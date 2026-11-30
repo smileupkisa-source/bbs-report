@@ -791,7 +791,7 @@ table.rtoc td.rn{font-family:Georgia,serif;font-size:22px;font-weight:800;color:
 #btnSubmit,#btnObExit{display:none}
 body.obsm #btnSubmit,body.obsm #btnObExit{display:inline-block}
 body.obsm #btnSubmit{background:#066ab9;color:#fff;border-color:#066ab9}
-body.obsm #setupBar,body.obsm #whoBar,body.obsm #tabs,body.obsm #deptBar,body.obsm #useNote,body.obsm [data-pg]:not([data-pg="log"]),body.obsm #btnSample,body.obsm #btnSave,body.obsm #lblLoad,body.obsm #btnReset,body.obsm #btnJoin,body.obsm #invBox,body.obsm #sumIn,body.obsm #jsonSt{display:none!important}
+body.obsm #setupBar,body.obsm #whoBar,body.obsm #tabs,body.obsm #deptBar,body.obsm #useNote,body.obsm [data-pg]:not([data-pg="log"]),body.obsm #btnSample,body.obsm #btnSave,body.obsm #lblLoad,body.obsm #btnReset,body.obsm #btnJoin,body.obsm #btnInvTop,body.obsm #invBox,body.obsm #sumIn,body.obsm #jsonSt{display:none!important}
 #obBar{margin:10px 0;background:#eef6ff;border:1px solid #b9d7f3;border-radius:12px;padding:10px 14px;line-height:1.6;font-size:14px}
 #obBar[hidden]{display:none}
 .bbmodal{position:fixed;inset:0;z-index:9500;background:rgba(10,20,35,.55);display:flex;align-items:flex-start;justify-content:center;padding:4vh 12px;overflow:auto}
@@ -800,6 +800,21 @@ body.obsm #setupBar,body.obsm #whoBar,body.obsm #tabs,body.obsm #deptBar,body.ob
 .bbhd{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
 .bbhd b{font-size:16px}
 .bbhd button{border:1px solid #cfd8e3;background:#f4f7fb;border-radius:10px;min-width:40px;min-height:40px;font-size:16px;cursor:pointer}
+.verb{font:600 11.5px/1 inherit;border:1px solid rgba(255,255,255,.55);background:rgba(255,255,255,.16);color:inherit;border-radius:999px;padding:4px 9px;min-height:0;cursor:pointer;white-space:nowrap}
+.oa-ver{background:none;border:0;color:inherit;opacity:.75;font:inherit;font-size:11px;padding:0 0 0 4px;min-height:0;text-decoration:underline dotted;cursor:pointer;display:inline}
+.verbig{border:1px solid #cfe0f5;background:#f3f8ff;border-radius:12px;padding:10px 12px;line-height:1.7}.verlog{padding-left:18px;margin:0}.verlog ul{margin:2px 0 8px;padding-left:16px;font-size:13px;line-height:1.55}
+#updBar{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:9600;display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;max-width:min(560px,calc(100% - 20px));background:#0b3d73;color:#fff;border-radius:14px;padding:10px 12px;box-shadow:0 8px 28px rgba(0,0,0,.35);font-size:13.5px}#updBar[hidden]{display:none}#updBar button{min-height:36px}
+.gt-why{background:#fff7e0;border:1px solid #f1d27a;color:#6b4b00;border-radius:10px;padding:9px 11px;margin:0 0 10px;line-height:1.55;font-weight:600}
+.gt-p{height:9px;border-radius:99px;background:#e3ebf5;overflow:hidden;margin:4px 0 6px}.gt-p i{display:block;height:100%;background:#1a8f5a;border-radius:99px;transition:width .3s}
+.gt-l{list-style:none;margin:8px 0;padding:0;display:grid;gap:6px}.gt-l li{display:flex;align-items:center;gap:10px;border:1px solid #d7e2ef;border-radius:12px;padding:8px 10px;background:#fff}
+.gt-l li.now{border-color:#e0a800;background:#fffbe9;box-shadow:0 0 0 2px #ffe08a}.gt-l li.ok{background:#f0faf4;border-color:#b9e0c9}
+.gt-n{flex:none;width:26px;height:26px;border-radius:50%;background:#dfe8f3;display:grid;place-items:center;font-weight:700;font-size:13px}.gt-l li.ok .gt-n{background:#1a8f5a;color:#fff}.gt-l li.now .gt-n{background:#e0a800;color:#fff}
+.gt-t{flex:1;min-width:0;line-height:1.4}.gt-t em{font-style:normal;font-size:11px;border-radius:99px;padding:1px 7px;background:#e8eef6;color:#46607d;margin-left:4px}.gt-l li.ok .gt-t em{background:#d6efdf;color:#1a6b43}
+.cpr{font-size:11px;line-height:1.4;color:#5d6f86;text-align:center;word-break:keep-all;text-wrap:balance}
+#cprFoot{position:sticky;bottom:0;z-index:55;background:rgba(238,243,250,.95);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);border-top:1px solid #dbe5f1;padding:5px 12px calc(5px + env(safe-area-inset-bottom))}
+.rs-cpr{color:rgba(255,255,255,.82);margin:16px 0 0}
+.oa-cpr{flex:none;background:#eef3fa;padding:5px 12px 3px}
+.helper{bottom:38px!important}.fab{bottom:40px!important}#toast{bottom:104px!important}#updBar{bottom:44px!important}
 .bbrow{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
 .bbrow button,.bbrow .btn{min-height:42px}
 .bbqr{display:flex;justify-content:center;margin:10px 0}
@@ -837,7 +852,7 @@ body.bbopen{overflow:hidden}
 .rs-note{font-size:12.5px;opacity:.85;margin:4px 4px 0}
 body.rsopen{overflow:hidden}
 /* 관찰자 앱 */
-body.obsm>*:not(#obApp):not(#bbModal):not(#toast):not(#askBox):not(#oaSheet):not(script):not(style){display:none!important}
+body.obsm>*:not(#obApp):not(#bbModal):not(#toast):not(#updBar):not(#askBox):not(#oaSheet):not(script):not(style){display:none!important}
 body.obsm{background:#0b1f3a;overflow:hidden;padding-bottom:0!important}
 body.obsm #toast{bottom:calc(98px + env(safe-area-inset-bottom));z-index:9600}
 #obApp{position:fixed;inset:0;z-index:50;display:flex;flex-direction:column;background:#eef3fa;max-width:600px;margin:0 auto;box-shadow:0 0 0 100vmax #0b1f3a}
@@ -995,11 +1010,12 @@ body.obsm #toast{bottom:calc(98px + env(safe-area-inset-bottom));z-index:9600}
 </div>
 <header class="top noprint">
   <div class="wrap">
-    <div class="brand"><img id="brandLogo" alt="회사 로고" hidden><h1>BBS 행동기반안전 프로그램</h1></div>
+    <div class="brand"><img id="brandLogo" alt="회사 로고" hidden><h1>BBS 행동기반안전 프로그램</h1><button type="button" class="verb" id="verBadge" data-ver title="버전 정보·새 버전 확인"></button></div>
     <div class="btns">
       <button id="btnLogo" type="button" title="회사 로고를 넣으면 관리자 화면과 관찰자 화면에 표시돼요">🖼 로고</button>
       <button id="btnRole" type="button" title="관리자 · 관찰자 모드를 다시 고르거나 기억 설정을 바꿔요">🔄 모드 바꾸기</button>
-      <button id="btnJoin" type="button" title="관리자가 보낸 초대 코드·QR로 관찰자로 들어가요">🔑 관찰자 초대 코드</button>
+      <button id="btnInvTop" type="button" class="primary" title="관찰자에게 보낼 초대 코드·QR·링크를 만들어요">🔑 관찰자 초대 코드 만들기</button>
+      <button id="btnJoin" type="button" title="관찰자로 입장해요. 관리자가 보낸 코드·QR이 있을 때만 쓰세요">🙋 관찰자로 입장(코드 입력)</button>
       <button id="btnSubmit" type="button">📤 제출하기</button>
       <button id="btnObExit" type="button">나가기</button>
       <button id="btnSample" type="button">가상 예시로 채우기</button>
@@ -1262,6 +1278,7 @@ body.obsm #toast{bottom:calc(98px + env(safe-area-inset-bottom));z-index:9600}
 
   <div id="report" aria-live="polite" data-pg="rep"></div>
 </main>
+<footer id="cprFoot" class="cpr noprint">COPYRIGHT@대한산업안전협회 안전보건진단본부 안전문화컨설팅부 Ph.D 김영석</footer>
 <button type="button" class="fab noprint primary" id="fabSave" data-save aria-label="저장">저장</button>
 <div id="dayLog" class="noprint" role="dialog" aria-modal="true" aria-labelledby="dlTitle" hidden><div class="dlin">
   <div class="dlh"><div class="dlt"><b id="dlTitle"></b><small id="dlSub"></small></div>
@@ -1271,13 +1288,14 @@ body.obsm #toast{bottom:calc(98px + env(safe-area-inset-bottom));z-index:9600}
 <button type="button" class="rs-card" data-role="admin"><span class="rs-ic" aria-hidden="true">🧑‍💼</span><span><b>관리자</b><small>회사·부서·핵심행동 등록 · 관찰자 초대 코드·QR 발급 · 제출 가져오기 · 보고서 작성</small></span></button>
 <button type="button" class="rs-card obs" data-role="obs"><span class="rs-ic" aria-hidden="true">🧑‍🔧</span><span><b>관찰자</b><small>초대 코드·QR로 입장 · 안전행동·안전대화·우려행동·우려대화만 입력 · 폰에 맞춘 화면</small></span></button>
 <label class="rs-rem"><input type="checkbox" id="rsRem" checked><span>이 기기에서는 앞으로 이 모드로 바로 시작하기 <b>(기억하기)</b></span></label>
-<p class="rs-note">나중에 관리자 화면 위쪽 ‘🔄 모드 바꾸기’나 관찰자 화면 메뉴에서 언제든 바꿀 수 있어요.</p></div></div>
+<p class="rs-note">나중에 관리자 화면 위쪽 ‘🔄 모드 바꾸기’나 관찰자 화면 메뉴에서 언제든 바꿀 수 있어요.</p><p class="cpr rs-cpr">COPYRIGHT@대한산업안전협회 안전보건진단본부 안전문화컨설팅부 Ph.D 김영석</p></div></div>
 <div id="obApp" class="noprint" hidden>
-<header class="oa-top"><img id="oaLogo" alt="회사 로고" hidden><div class="oa-ttl"><small id="oaCo"></small><b id="oaDept"></b><span>🧑‍🔧 관찰자 · <span id="oaWho" style="display:inline"></span></span></div><div id="oaRing" role="img" aria-label="관찰 진행"></div><button type="button" id="oaMenu" aria-label="메뉴">⋯</button></header>
+<header class="oa-top"><img id="oaLogo" alt="회사 로고" hidden><div class="oa-ttl"><small id="oaCo"></small><b id="oaDept"></b><span>🧑‍🔧 관찰자 · <span id="oaWho" style="display:inline"></span> <button type="button" class="oa-ver" data-ver title="버전 정보"></button></span></div><div id="oaRing" role="img" aria-label="관찰 진행"></div><button type="button" id="oaMenu" aria-label="메뉴">⋯</button></header>
 <div class="oa-days" id="oaDays" role="group" aria-label="관찰 날짜"></div>
 <div class="oa-slots" id="oaSlots" role="group" aria-label="시간대"></div>
 <div class="oa-meta" id="oaMeta"></div>
 <main class="oa-main" id="oaMain"></main>
+<div class="cpr oa-cpr">COPYRIGHT@대한산업안전협회 안전보건진단본부 안전문화컨설팅부 Ph.D 김영석</div>
 <footer class="oa-bar"><div id="oaSum" role="status"></div><button type="button" class="oa-go" id="oaSubmit">📤 제출하기</button></footer>
 </div>
 <div id="oaSheet" class="noprint" role="dialog" aria-modal="true" aria-labelledby="oaShT" hidden><div class="oa-sh"><div class="oa-shh"><b id="oaShT"></b><button type="button" id="oaShX" aria-label="닫기">✕</button></div><div id="oaShB"></div></div></div>
@@ -4529,10 +4547,10 @@ function jsonStat(){var e=$('#jsonSt');if(!e)return;var sig='',tm=0;try{sig=LS.g
 var jsT=null;function jsonStatSoon(){clearTimeout(jsT);jsT=setTimeout(jsonStat,1200)}
 function noteInit(){var n=$('#useNote');if(!n)return;var seen=false;try{seen=!!LS.getItem(NOTE1)}catch(e){}n.hidden=seen;
   $('#useNoteOk').onclick=function(){try{LS.setItem(NOTE1,'1')}catch(e){}n.hidden=true}}
-$('#btnSave').onclick=function(){sfx('save');readForm();save();saveF();var ds={};ORG.list.forEach(function(d){var sn=snapOf(d.id);ds[d.id]={S:sn.S,F:sn.F}});var many=ORG.list.length>1,o={_orgv:1,org:ORG,depts:ds};var nm='BBS_12주_입력_'+(many?'전부서':(S.dept||'부서').replace(/[^\w가-힣]+/g,'_'))+'.json';saveFile(new Blob([JSON.stringify(o,null,1)],{type:'application/json'}),nm,function(ok,where){if(ok)jsonMark();if(!ok||where)saveMsg('입력(JSON)')(ok,where)})};
+$('#btnSave').onclick=function(){sfx('save');readForm();save();saveF();var ds={};ORG.list.forEach(function(d){var sn=snapOf(d.id);ds[d.id]={S:sn.S,F:sn.F}});var many=ORG.list.length>1,o={_orgv:1,appVer:APP_VER,org:ORG,depts:ds};var nm='BBS_12주_입력_'+(many?'전부서':(S.dept||'부서').replace(/[^\w가-힣]+/g,'_'))+'.json';saveFile(new Blob([JSON.stringify(o,null,1)],{type:'application/json'}),nm,function(ok,where){if(ok)jsonMark();if(!ok||where)saveMsg('입력(JSON)')(ok,where)})};
 $('#fileLoad').addEventListener('change',function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){try{var jo=JSON.parse(r.result);
   if(jo&&jo._orgv&&isObj(jo.depts)){var no=normOrg(jo.org);no.list.forEach(function(d){var x=jo.depts[d.id];if(!isObj(x))return;var ss=normSlots(merge(defaults(),isObj(x.S)?x.S:{}));try{LS.setItem(okey(d.id,KEY),JSON.stringify(ss));LS.setItem(okey(d.id,FKEY),JSON.stringify(normF(x.F)))}catch(q){}});
-    ORG=no;saveO();S=load(ORG.cur)||defaults();try{F=normF(JSON.parse(LS.getItem(okey(ORG.cur,FKEY))||'null'))}catch(q){F=normF(null)}buildMeets();buildMeetUI();$('#cycSel').value=String(ORG.cyc);CM.n=0;afterLoad();jsonMark();$('#msg').textContent='불러왔습니다(부서 '+ORG.list.length+'곳).';return}
+    ORG=no;saveO();S=load(ORG.cur)||defaults();try{F=normF(JSON.parse(LS.getItem(okey(ORG.cur,FKEY))||'null'))}catch(q){F=normF(null)}buildMeets();buildMeetUI();$('#cycSel').value=String(ORG.cyc);CM.n=0;afterLoad();jsonMark();$('#msg').textContent='불러왔습니다(부서 '+ORG.list.length+'곳).'+(jo.appVer&&verCmp(jo.appVer,APP_VER)>0?' ※ 더 새 버전(v'+jo.appVer+')에서 저장한 파일이에요. 업데이트 후 확인해 주세요.':'');return}
   if(jo&&isObj(jo._follow)){F=normF(jo._follow);saveF()}delete jo._follow;S=normSlots(merge(defaults(),jo));save();fillForm();fuBadge();jsonMark();$('#msg').textContent='불러왔습니다. “12주 보고서 만들기”를 눌러 주세요.'}catch(x){$('#msg').textContent='파일을 읽지 못했습니다. 이 도구에서 저장한 JSON인지 확인해 주세요.'}};r.readAsText(f);e.target.value=''});
 
 /* ---------- 기본정보 엑셀 서식 다운로드 · 업로드 ---------- */
@@ -4799,6 +4817,8 @@ function invPayload(){if(!S.invId){S.invId=invNew();save()}
 function invSum(p){var rs=String(p.ob||'').split(/[\n,]+/).map(function(t){return t.trim()}).filter(Boolean);
   return '<div class="bbsum">'+(p.lg?'<img class="bblg" src="'+p.lg+'" alt="">':'')+'<b>'+esc((p.co&&p.co!==p.dp?p.co+' · ':'')+p.dp)+'</b><br>핵심행동(CBI) '+p.bh.filter(function(t){return t}).length+'개 · 관찰 시작 '+esc(p.st)+' · '+p.dy.slice().sort(function(a,b){return ((a+6)%7)-((b+6)%7)}).map(function(d){return DAYN[d]}).join('·')+'요일 · '+esc((p.sl||[]).join('·'))+' · 관찰자 '+rs.length+'명</div>'}
 function invOpen(){readForm();
+  if(GATE_ON&&gateMissing().length){gateOpen('관찰자를 초대하기 전에 아래 필수 설정을 먼저 끝내 주세요.');return}
+  if(GATE_ON&&/가상/.test(S.dept||'')&&!window.confirm('지금 입력된 내용은 ‘가상 예시’예요.\n이 내용으로 관찰자 초대 코드를 만들까요?\n\n[확인] 만들기  /  [취소] 돌아가서 우리 부서 정보로 바꾸기'))return;
   var nb=NB(),bh=S.behaviors.slice(0,nb).filter(function(t){return t&&String(t).trim()});
   if(!String(S.dept||'').trim()){fuToast('먼저 위쪽에서 회사·부서명(기본정보)을 입력해 주세요.',true);return}
   if(!bh.length){fuToast('핵심행동(CBI)을 한 개 이상 입력해 주세요.',true);return}
@@ -4975,14 +4995,14 @@ function obEnter(){var l=obProfiles();
   if(!l.length){joOpen('',true);return}
   var last='';try{last=PRAW.getItem('bbs12_lastob')||''}catch(e){}
   l.sort(function(a,b){return (b.t||0)-(a.t||0)});var p=l.filter(function(x){return x.id===last})[0]||l[0];obSwitch(p.id)}
-document.querySelectorAll('#roleSel [data-role]').forEach(function(b){b.onclick=function(){var r=b.dataset.role,rem=$('#rsRem').checked;roleSet(r,rem);roleHide();if(r==='obs')obEnter()}});
+document.querySelectorAll('#roleSel [data-role]').forEach(function(b){b.onclick=function(){var r=b.dataset.role,rem=$('#rsRem').checked;roleSet(r,rem);roleHide();if(r==='obs')obEnter();else gateAuto()}});
 $('#btnRole').onclick=function(){roleShow()};
 function roleInit(){
   if(OBSM){oaShow();return}
   if(/[#&]join=/.test(location.hash||''))return;
-  if(navigator.webdriver&&!/[?&]chooser=1/.test(location.search))return;
+  if(navigator.webdriver&&!/[?&]chooser=1/.test(location.search)){gateAuto();return}
   var cur=roleGet()||roleSess();
-  if(cur==='admin')return;
+  if(cur==='admin'){gateAuto();return}
   if(cur==='obs'){obEnter();return}
   roleShow()}
 /* ---- 관찰자 몰입형 화면 ---- */
@@ -5069,6 +5089,85 @@ function oaWake(){try{if(navigator.wakeLock&&document.visibilityState==='visible
 document.addEventListener('visibilitychange',function(){if(OBSM&&document.visibilityState==='visible')oaWake()});
 function oaShow(){if(oa.ready)return;oa.ready=true;$('#obApp').hidden=false;oaRender();document.addEventListener('pointerdown',oaWake,{once:true})}
 $('#btnLogo').onclick=logoOpen;
+/* ---------- 버전 표시 · 새 버전 알림 · 관리자 첫 설정 안내(게이트) ---------- */
+var APP_VER='1.1.1',APP_DATE='2026-11-30',
+CHLOG=[
+ {v:'1.1.1',d:'2026-11-30',t:['모든 화면 하단(관리자·모드 선택·관찰자)에 저작권 문구를 표시해요']},
+ {v:'1.1.0',d:'2026-11-30',t:['관리자 첫 설정 안내: 로고·부서명·팀 인원·관찰 일정·관찰자·핵심행동을 순서대로 안내하고, 빠진 게 있으면 팝업으로 알려 줘요','필수 설정을 마치기 전에는 관찰일지·위원회·후속관리·결과보고서 탭과 초대 코드 만들기가 열리지 않아요','위쪽 버튼을 “🔑 관찰자 초대 코드 만들기”로 바꾸고, 관찰자 입장 버튼은 따로 나눴어요','버전 표시·버전 정보·새 버전 알림을 넣고, 저장 파일(JSON)에 버전을 기록해요']},
+ {v:'1.0.0',d:'2026-11',t:['관찰자 모드: 초대 코드·QR, 제출 코드·파일, 가져오기','관리자/관찰자 선택·기억, 회사 로고, 관찰자 모바일 몰입 화면','웹(PWA)·안드로이드·윈도우 설치형 배포']}];
+function verEnv(){var C=window.Capacitor;
+  if(C&&C.isNativePlatform&&C.isNativePlatform())return 'app';
+  if(/Electron\//.test(navigator.userAgent||''))return 'win';
+  try{if(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)return 'pwa'}catch(e){}
+  return 'web'}
+var VENV={app:'안드로이드 앱',win:'윈도우 설치형',pwa:'설치한 웹앱(PWA)',web:'웹 브라우저'};
+function verCmp(a,b){a=String(a).split('.').map(Number);b=String(b).split('.').map(Number);
+  for(var i=0;i<3;i++){var x=a[i]||0,y=b[i]||0;if(x!==y)return x>y?1:-1}return 0}
+function verOpen(){
+  var h='<div class="verbig"><b>BBS 행동기반안전 프로그램</b><div>버전 <b>v'+APP_VER+'</b> · '+APP_DATE+'</div><div class="note">실행 형태: '+VENV[verEnv()]+'</div></div>'
+   +'<div class="bbrow"><button type="button" class="primary sm" id="verChk">🔄 새 버전 확인</button></div><div id="verMsg" class="note" role="status"></div>'
+   +'<h4 style="margin:12px 0 4px">바뀐 내용</h4><ol class="verlog">'+CHLOG.map(function(c){return '<li><b>v'+esc(c.v)+'</b> <span class="note">'+esc(c.d)+'</span><ul>'+c.t.map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul></li>'}).join('')+'</ol>'
+   +'<div class="note">입력한 데이터는 이 기기에 저장돼요. 새 버전으로 바꿔도 지워지지 않아요. 그래도 JSON 파일 저장은 해 두세요.</div>';
+  bbOpen('버전 정보',h);
+  $('#verChk').onclick=function(){verCheck(true,function(m,bad){var e=$('#verMsg');if(e){e.textContent=m;e.className='note'+(bad?' bad':' good')}})}}
+function verCheck(manual,say){
+  function out(m,bad){if(say)say(m,bad);else if(manual)fuToast(m,bad)}
+  var env=verEnv();
+  if(env==='app'){out('안드로이드 앱은 Play 스토어(또는 새로 받은 설치 파일)로 업데이트해요.');return}
+  if(env==='win'||!/^https?:$/.test(location.protocol)){out('이 형태는 새 설치 파일로 업데이트해요. 새 버전 안내를 확인하세요.');return}
+  try{fetch('version.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.ok?r.json():Promise.reject(new Error('x'))}).then(function(j){
+    if(j&&j.ver&&verCmp(j.ver,APP_VER)>0){updShow(j);out('새 버전 v'+j.ver+'이 있어요. 아래 “지금 업데이트”를 눌러 주세요.')}
+    else out('최신 버전이에요 ✓ (v'+APP_VER+')')},function(){out('업데이트 확인에 실패했어요. 인터넷 연결을 확인해 주세요.',true)})}catch(e){out('업데이트 확인에 실패했어요.',true)}}
+function updShow(j){var b=$('#updBar');if(!b){b=document.createElement('div');b.id='updBar';b.className='noprint';b.setAttribute('role','status');document.body.appendChild(b)}
+  b.hidden=false;b.innerHTML='<span>🆕 새 버전 <b>v'+esc(j.ver)+'</b>이 나왔어요'+(j.note?' · '+esc(String(j.note).slice(0,60)):'')+'</span><button type="button" class="primary sm" id="updGo">지금 업데이트</button><button type="button" class="sm" id="updNo" aria-label="나중에">나중에</button>';
+  $('#updNo').onclick=function(){b.hidden=true};
+  $('#updGo').onclick=function(){try{readForm();save();saveF()}catch(e){}
+    var done=function(){location.reload()};
+    try{(window.caches?caches.keys().then(function(ks){return Promise.all(ks.map(function(k){return caches.delete(k)}))}):Promise.resolve()).then(function(){
+      return navigator.serviceWorker&&navigator.serviceWorker.getRegistration?navigator.serviceWorker.getRegistration().then(function(r){return r&&r.update()}):0}).then(done,done)}catch(e){done()}}}
+[].forEach.call(document.querySelectorAll('[data-ver]'),function(e){e.textContent='v'+APP_VER;e.onclick=verOpen});
+setTimeout(function(){if(!navigator.webdriver)verCheck(false)},4000);
+
+/* ---- 관리자 첫 설정 안내 ---- */
+var GATE_ON=!EMBED&&(!navigator.webdriver||/[?&]gate=1/.test(location.search)),GSK='bbs12_gate_s',GLG='bbs12_gate_logo',
+GITEMS=[{n:'회사 로고',tx:'우리 회사 것임을 알아보도록 관리자·관찰자 화면에 표시돼요.',opt:1},
+ {n:'회사·부서명',tx:'예) ○○물류 출고1팀',i:0},{n:'팀 인원',tx:'부서 전체 인원을 숫자로 적어요.',i:1},{n:'관찰 일정',tx:'시작일·요일·시간대를 확인해요. 기본값이 들어 있어요.',i:2},
+ {n:'관찰자',tx:'관찰을 맡을 사람을 한 칸에 한 명씩, 최소 1명 적어요.',i:3},{n:'핵심행동(CBI) 3개 이상',tx:'눈으로 보이는 행동을 3~5개 적어요.',i:4}],
+GTAB={log:'관찰일지',cmt:'BBS안전위원회',fu:'후속관리',rep:'결과보고서'};
+function gateMissing(){var d=[],m=[];try{d=setupDone()}catch(e){return m}d.forEach(function(ok,i){if(!ok)m.push(i)});return m}
+function gateSkip(){try{return LS.getItem(GLG)==='1'}catch(e){return false}}
+function gateOpen(why){
+  var d=[];try{d=setupDone()}catch(e){d=[1,1,1,1,1]}
+  var st=GITEMS.map(function(g){return g.opt?!!S.logo:!!d[g.i]}),n=st.filter(Boolean).length,skip=gateSkip(),cur=-1,reqOk=gateMissing().length===0;
+  st.forEach(function(ok,i){if(cur<0&&!ok&&!(i===0&&skip))cur=i});
+  var h=(why?'<div class="gt-why">'+esc(why)+'</div>':'')
+   +'<div class="gt-p" role="img" aria-label="'+n+'/6 완료"><i style="width:'+Math.round(n/6*100)+'%"></i></div><div class="note">'+n+' / 6 완료 · <b>필수 5개</b>를 마치면 관찰일지·보고서·초대 코드가 열려요</div><ol class="gt-l">';
+  GITEMS.forEach(function(g,i){var ok=st[i],now=i===cur;
+    h+='<li class="'+(ok?'ok':now?'now':'')+'"><span class="gt-n">'+(ok?'✔':(i+1))+'</span><div class="gt-t"><b>'+esc(g.n)+'</b> <em>'+(g.opt?'권장':'필수')+'</em><div class="note">'+esc(g.tx)+'</div></div>'+(ok?'':'<button type="button" class="'+(now?'primary ':'')+'sm" data-gi="'+i+'">'+(now?'지금 하기 ▶':'하기')+'</button>')+'</li>'});
+  h+='</ol>';
+  if(/가상/.test(S.dept||''))h+='<div class="note bad">지금 입력된 내용은 <b>가상 예시</b>예요. 우리 부서 정보로 바꾼 뒤에 초대하세요.</div>';
+  h+='<div class="bbrow">'+(reqOk?'<button type="button" class="primary" id="gtInv">🔑 관찰자 초대 코드 만들기</button>':'')+(!st[0]&&!skip?'<button type="button" class="sm" id="gtSkip">로고는 나중에</button>':'')+'<button type="button" class="sm" id="gtClose">닫기</button></div>';
+  bbOpen(reqOk?'✅ 필수 설정이 끝났어요':'🧭 먼저 이것부터 해 주세요',h);
+  [].forEach.call(document.querySelectorAll('#bbB [data-gi]'),function(b){b.onclick=function(){gateGo(+b.dataset.gi)}});
+  var c=$('#gtClose');if(c)c.onclick=bbClose;
+  var s=$('#gtSkip');if(s)s.onclick=function(){try{LS.setItem(GLG,'1')}catch(e){}gateOpen(why)};
+  var iv=$('#gtInv');if(iv)iv.onclick=function(){bbClose();setTimeout(invOpen,60)}}
+function gateGo(i){bbClose();
+  if(i===0){logoOpen();bbCb=function(){setTimeout(function(){gateOpen()},60)};return}
+  setTimeout(function(){setupGo(GITEMS[i].i)},60)}
+function gateAuto(){if(!GATE_ON||OBSM)return;var s='';try{s=sessionStorage.getItem(GSK)||''}catch(e){}if(s)return;
+  var miss=gateMissing().length>0;if(!miss&&(S.logo||gateSkip()))return;
+  try{sessionStorage.setItem(GSK,'1')}catch(e){}
+  setTimeout(function(){if(document.body.classList.contains('rsopen')||OBSM)return;
+    gateOpen(miss?'처음 오셨네요! 아래 순서대로 설정을 마치면 관찰자를 초대할 수 있어요.':'로고를 넣으면 우리 회사 것임을 한눈에 알아볼 수 있어요.')},500)}
+var _tg0=tabGo;
+tabGo=function(t,ns){
+  if(GATE_ON&&!OBSM&&GTAB[t]&&gateMissing().length){
+    if(!ns)gateOpen('“'+GTAB[t]+'”은(는) 아래 필수 설정을 마친 뒤에 열려요.');
+    return _tg0('info',true)}
+  return _tg0(t,ns)};
+$('#btnInvTop').onclick=function(){invOpen()};
+
 brandRender();roleInit();
 
 var _al0=afterLoad;afterLoad=function(){var r=_al0.apply(this,arguments);try{subLogRender();obBarInit();brandRender()}catch(e){}return r};
