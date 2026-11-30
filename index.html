@@ -922,6 +922,53 @@ body.obsm #toast{bottom:calc(98px + env(safe-area-inset-bottom));z-index:9600}
 .oa-go.sm{min-height:44px;font-size:15px}
 .oa-go.un{background:linear-gradient(160deg,#e8590c,#c2410c)}
 .oa-dot{position:absolute;right:-3px;top:-3px;width:14px;height:14px;border-radius:50%;background:#ffd166;border:2px solid #fff}
+/* v1.2 관찰자 화면: 상단 압축 · 4칸 중앙 */
+.oa-top{padding:calc(6px + env(safe-area-inset-top)) 10px 6px;gap:8px}
+#oaLogo{height:34px;max-width:84px}
+.oa-ttl b{font-size:16px;line-height:1.25}
+.oa-ttl span{font-size:12px;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.oa-ttl small{display:none}.oa-ttl span span{display:inline}
+#oaRing{width:40px;height:40px}#oaRing::before{inset:4px}
+#oaMenu{width:40px;height:40px;font-size:20px}
+.oa-days{gap:5px;overflow:visible;padding:5px 8px 3px;scroll-snap-type:none}
+.oa-d{flex:1;min-width:0;min-height:46px;padding:3px 1px 4px;border-radius:12px}
+.oa-d small{font-size:10px;line-height:1.2;min-height:12px}.oa-d b{font-size:14.5px;line-height:1.2}.oa-d span{font-size:10.5px;line-height:1.2}
+.oa-d.cal{flex:0 0 44px;justify-content:center}.oa-d.cal b{font-size:17px;line-height:1.3}
+.oa-slots{padding:3px 8px 5px;gap:6px}
+.oa-s{min-height:36px;font-size:14px;border-radius:10px;padding:0 6px;line-height:1.2}
+.oa-meta{display:none}
+.oa-main{display:flex;flex-direction:column;padding:8px 10px 4px;overflow-y:auto}
+.oa-card{display:none;margin:0;border-radius:20px}
+.oa-card.on{display:flex;flex-direction:column;flex:1;min-height:250px;padding:10px}
+.oa-bn{flex:none;margin:0 2px 8px;font-size:15px;line-height:1.35;align-items:center}
+.oa-bt{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.oa-grid{flex:1;min-height:0;grid-auto-rows:minmax(0,1fr);gap:8px}
+.oa-t{min-height:0;height:100%}
+.oa-tap{min-height:0;height:100%;padding:8px 6px 6px;justify-content:center}
+.oa-n{font-size:clamp(30px,7vh,60px)}
+.oa-lab{font-size:13px}
+.oa-bars{flex:none;margin-top:6px}
+.oa-pg{flex:none;display:flex;align-items:center;gap:8px;padding:2px 10px 4px}
+.oa-pg[hidden]{display:none}
+.oa-pb{flex:none;width:52px;height:38px;border-radius:12px;border:1.5px solid #c5d0de;background:#fff;color:#12263f;font-size:24px;line-height:1;cursor:pointer;padding:0}
+.oa-pb:disabled{opacity:.3;cursor:default}
+.oa-dots{flex:1;display:flex;gap:7px;justify-content:center}
+.oa-dt{width:34px;height:34px;border-radius:50%;border:1.5px solid #c5d0de;background:#fff;color:#33475f;font:inherit;font-weight:800;font-size:14px;cursor:pointer;padding:0}
+.oa-dt.has:not(.on){background:#eaf8ee;border-color:#8fd0a1;color:#14612b}
+.oa-dt.on{background:#0d5aa7;border-color:#0d5aa7;color:#fff}
+.oa-cpr{padding:2px 12px 2px;font-size:10px}
+.oa-bar{padding:8px 12px calc(8px + env(safe-area-inset-bottom))}
+.oa-go{min-height:46px}
+.oa-wk{margin:0 0 12px}.oa-wk>b{display:block;margin:0 0 6px;font-size:14px}
+.oa-wd{display:grid;grid-template-columns:repeat(auto-fill,minmax(62px,1fr));gap:6px}
+.oa-wd .oa-d{min-height:56px}
+.sb-ok{background:#eaf8ee;color:#14612b;border-radius:10px;padding:8px 10px;margin:8px 0;font-size:13.5px;font-weight:600}
+.sb-big{width:100%;min-height:58px;font-size:18px;border-radius:16px;color:#fff!important;background:linear-gradient(160deg,#0d5aa7,#0b3b6e)!important}
+.sb-msg{border-radius:10px;padding:8px 10px;margin:6px 0;font-size:13.5px;line-height:1.55}.sb-msg.good{background:#eaf8ee;color:#14612b}.sb-msg.bad{background:#fdecec;color:#991b1b}
+#sbMore{margin-top:10px}#sbMore summary{cursor:pointer;font-weight:700;color:#0d5aa7;padding:6px 0}
+.note.warn{background:#fff7e0;border:1px solid #f1d27a;color:#6b4b00;border-radius:10px;padding:7px 10px}
+
+.rxbox{margin:10px 0;padding:10px 12px;border:1px solid var(--line,#d8dee4);border-radius:10px;background:rgba(0,122,255,.04)}.rx-on{color:#0a7a3b;font-weight:700}.rx-off{color:#888;font-weight:700}.rx-ol{padding-left:20px;line-height:1.65;font-size:14px}.rx-ol li{margin:8px 0}.sb-alt{display:block;width:100%;margin:8px 0;padding:13px;border-radius:12px;border:2px solid #1a73e8;background:#fff;color:#1a73e8;font-size:16px;font-weight:700}.sb-alt[hidden]{display:none}
 #oaSheet{position:fixed;inset:0;z-index:9300;background:rgba(10,20,35,.55);display:flex;align-items:flex-end;justify-content:center}
 #oaSheet[hidden]{display:none}
 .oa-sh{background:#fff;width:min(600px,100%);border-radius:22px 22px 0 0;padding:14px 14px calc(16px + env(safe-area-inset-bottom));max-height:86vh;overflow:auto;animation:oaup .22s ease-out;color:#12263f}
@@ -1141,6 +1188,7 @@ body.obsm #toast{bottom:calc(98px + env(safe-area-inset-bottom));z-index:9600}
     <details class="inner noprint" id="invBox" data-help="invBox" style="margin:8px 0"><summary><b>👥 관찰자 초대 · 제출 가져오기</b> <span class="note">서버 없이 코드·QR로</span></summary>
       <div class="note" style="margin:8px 0;line-height:1.6">① 회사·부서명과 핵심행동(CBI)·일정을 저장한 뒤 <b>초대 코드·QR</b>을 만들어 관찰자에게 보내요. ② 관찰자가 코드로 들어와 <b>안전행동·안전대화·우려행동·우려대화만</b> 입력하고 <b>제출</b>해요. ③ 제출 코드·파일·QR을 아래에서 <b>가져오면</b> 관찰일지에 합쳐져요.</div>
       <div class="bbrow"><button type="button" class="primary sm" id="btnInv">🔑 초대 코드·QR 만들기</button></div>
+      <div class="rxbox"><b>📡 자동 수신</b> <span class="note">(선택) 구글 시트로 제출이 바로 도착</span><div class="note" id="rxState" role="status"></div><div class="bbrow"><button type="button" class="sm" id="btnRx">⚙️ 자동 수신 설정</button><button type="button" class="sm" id="btnRxPull" hidden>🔄 지금 가져오기</button></div></div>
       <label class="f" for="subIn" style="display:block;margin-top:8px">제출 가져오기 <span class="note">(여러 명의 제출 코드를 한꺼번에 붙여 넣어도 돼요)</span></label>
       <textarea id="subIn" rows="3" placeholder="BBS1.… 제출 코드를 붙여 넣으세요"></textarea>
       <div class="bbrow"><button type="button" class="primary sm" id="btnSubGo">가져오기</button><label class="btn sm" style="margin:0">📂 파일 선택<input id="subFile" type="file" accept=".txt,.json,text/plain,application/json" multiple hidden></label><button type="button" class="sm" id="btnSubScan">📷 QR 읽기</button></div>
@@ -1290,11 +1338,12 @@ body.obsm #toast{bottom:calc(98px + env(safe-area-inset-bottom));z-index:9600}
 <label class="rs-rem"><input type="checkbox" id="rsRem" checked><span>이 기기에서는 앞으로 이 모드로 바로 시작하기 <b>(기억하기)</b></span></label>
 <p class="rs-note">나중에 관리자 화면 위쪽 ‘🔄 모드 바꾸기’나 관찰자 화면 메뉴에서 언제든 바꿀 수 있어요.</p><p class="cpr rs-cpr">COPYRIGHT@대한산업안전협회 안전보건진단본부 안전문화컨설팅부 Ph.D 김영석</p></div></div>
 <div id="obApp" class="noprint" hidden>
-<header class="oa-top"><img id="oaLogo" alt="회사 로고" hidden><div class="oa-ttl"><small id="oaCo"></small><b id="oaDept"></b><span>🧑‍🔧 관찰자 · <span id="oaWho" style="display:inline"></span> <button type="button" class="oa-ver" data-ver title="버전 정보"></button></span></div><div id="oaRing" role="img" aria-label="관찰 진행"></div><button type="button" id="oaMenu" aria-label="메뉴">⋯</button></header>
+<header class="oa-top"><img id="oaLogo" alt="회사 로고" hidden><div class="oa-ttl"><b id="oaDept"></b><span><small id="oaCo"></small> 🧑‍🔧 <span id="oaWho" style="display:inline"></span> · <span id="oaWk"></span> <button type="button" class="oa-ver" data-ver title="버전 정보"></button></span></div><div id="oaRing" role="img" aria-label="관찰 진행"></div><button type="button" id="oaMenu" aria-label="메뉴">⋯</button></header>
 <div class="oa-days" id="oaDays" role="group" aria-label="관찰 날짜"></div>
 <div class="oa-slots" id="oaSlots" role="group" aria-label="시간대"></div>
 <div class="oa-meta" id="oaMeta"></div>
 <main class="oa-main" id="oaMain"></main>
+<div class="oa-pg" id="oaPg" hidden></div>
 <div class="cpr oa-cpr">COPYRIGHT@대한산업안전협회 안전보건진단본부 안전문화컨설팅부 Ph.D 김영석</div>
 <footer class="oa-bar"><div id="oaSum" role="status"></div><button type="button" class="oa-go" id="oaSubmit">📤 제출하기</button></footer>
 </div>
@@ -4813,9 +4862,9 @@ function scanOpen(onText,title){
 /* ---- 관리자: 초대 코드 ---- */
 function invNew(){return fnvH('inv|'+Date.now()+'|'+Math.random())}
 function invPayload(){if(!S.invId){S.invId=invNew();save()}
-  var nb=NB();return {v:1,k:'inv',id:S.invId,co:PNAME||'',dp:S.dept||'',st:S.start,dy:S.days,sl:S.slots,sn:S.slotNames,ob:S.observers||'',bh:S.behaviors.slice(0,nb),nb:nb,mo:S.mo,at:Date.now()}}
+  var nb=NB();return {v:1,k:'inv',id:S.invId,co:PNAME||'',dp:S.dept||'',st:S.start,dy:S.days,sl:S.slots,sn:S.slotNames,ob:S.observers||'',bh:S.behaviors.slice(0,nb),nb:nb,mo:S.mo,at:Date.now(),rx:rxOk(S.rx)?S.rx:''}}
 function invSum(p){var rs=String(p.ob||'').split(/[\n,]+/).map(function(t){return t.trim()}).filter(Boolean);
-  return '<div class="bbsum">'+(p.lg?'<img class="bblg" src="'+p.lg+'" alt="">':'')+'<b>'+esc((p.co&&p.co!==p.dp?p.co+' · ':'')+p.dp)+'</b><br>핵심행동(CBI) '+p.bh.filter(function(t){return t}).length+'개 · 관찰 시작 '+esc(p.st)+' · '+p.dy.slice().sort(function(a,b){return ((a+6)%7)-((b+6)%7)}).map(function(d){return DAYN[d]}).join('·')+'요일 · '+esc((p.sl||[]).join('·'))+' · 관찰자 '+rs.length+'명</div>'}
+  return '<div class="bbsum">'+(p.lg?'<img class="bblg" src="'+p.lg+'" alt="">':'')+'<b>'+esc((p.co&&p.co!==p.dp?p.co+' · ':'')+p.dp)+'</b><br>핵심행동(CBI) '+p.bh.filter(function(t){return t}).length+'개 · 관찰 시작 '+esc(p.st)+' · '+p.dy.slice().sort(function(a,b){return ((a+6)%7)-((b+6)%7)}).map(function(d){return DAYN[d]}).join('·')+'요일 · '+esc((p.sl||[]).join('·'))+' · 관찰자 '+rs.length+'명'+(rxOk(p.rx)?'<br><span class="note">📡 제출하면 관리자에게 바로 전송돼요</span>':'')+'</div>'}
 function invOpen(){readForm();
   if(GATE_ON&&gateMissing().length){gateOpen('관찰자를 초대하기 전에 아래 필수 설정을 먼저 끝내 주세요.');return}
   if(GATE_ON&&/가상/.test(S.dept||'')&&!window.confirm('지금 입력된 내용은 ‘가상 예시’예요.\n이 내용으로 관찰자 초대 코드를 만들까요?\n\n[확인] 만들기  /  [취소] 돌아가서 우리 부서 정보로 바꾸기'))return;
@@ -4829,7 +4878,7 @@ function invOpen(){readForm();
       +(qr?'<div class="bbqr">'+qr+'</div><div class="note" style="text-align:center">관찰자 폰의 <b>카메라</b>로 비추면 링크가 열려요. 앱에서는 <b>🔑 관찰자 초대 코드 → QR 읽기</b>를 쓰세요.</div>':'<div class="note bad">핵심행동 문구가 길어 QR로는 담기지 않아요. 아래 코드·링크로 보내 주세요.</div>')
       +'<label class="f" for="bbCode" style="margin-top:10px;display:block">초대 코드 <span class="note">(카톡·메일로 그대로 보내세요)</span></label><textarea id="bbCode" readonly rows="4" style="width:100%;font:12px/1.4 monospace">'+esc(code)+'</textarea>'
       +'<div class="bbrow"><button type="button" class="primary sm" id="bbCp">📋 코드 복사</button><button type="button" class="sm" id="bbLk">🔗 링크 복사</button><button type="button" class="sm" id="bbFl">💾 파일로 저장</button><button type="button" class="sm" id="bbSh">📤 공유</button></div>'
-      +'<ul class="note bbul"><li>코드를 가진 사람은 누구나 이 부서의 관찰자로 들어올 수 있어요. 관찰자에게만 보내세요.</li><li>관찰자는 이름 대신 <b>별칭</b>을 써도 돼요. 입력 내용은 서버로 가지 않고, 관찰자가 보낸 <b>제출 코드·파일</b>을 아래 ‘제출 가져오기’로 합쳐요.</li><li>핵심행동·일정을 바꿨다면 <b>새 코드를 다시 보내세요.</b> (관찰 시작 뒤에는 CBI 문구를 바꾸지 마세요.)</li></ul>');
+      +'<ul class="note bbul"><li>코드를 가진 사람은 누구나 이 부서의 관찰자로 들어올 수 있어요. 관찰자에게만 보내세요.</li><li>관찰자는 이름 대신 <b>별칭</b>을 써도 돼요. '+(rxOk(S.rx)?'제출하면 <b>내 구글 시트</b>로 바로 전송되고, 이 프로그램을 열면 <b>자동으로 가져와요.</b>':'입력 내용은 서버로 가지 않고, 관찰자가 보낸 <b>제출 코드·파일</b>을 아래 ‘제출 가져오기’로 합쳐요.')+'</li><li>핵심행동·일정을 바꿨다면 <b>새 코드를 다시 보내세요.</b> (관찰 시작 뒤에는 CBI 문구를 바꾸지 마세요.)</li></ul>');
     $('#bbCp').onclick=function(){bbCopy(code,'초대 코드를 복사했어요.')};
     $('#bbLk').onclick=function(){bbCopy(url,'초대 링크를 복사했어요.')};
     $('#bbSh').onclick=function(){bbShare('BBS 관찰자 초대','BBS 행동기반안전 관찰자 초대예요.\n앱·웹에서 열고 코드를 넣어 주세요.\n'+url+'\n\n코드: '+code)};
@@ -4838,7 +4887,7 @@ function invOpen(){readForm();
 /* ---- 관찰자: 코드로 들어오기 ---- */
 function invOk(p){return p&&p.v===1&&p.k==='inv'&&typeof p.id==='string'&&p.id&&typeof p.dp==='string'&&p.dp&&Array.isArray(p.bh)&&Array.isArray(p.dy)&&dOk(p.st)}
 function invClean(p){var nb=+p.nb>=3&&+p.nb<=5?+p.nb:5,b=['','','','',''];p.bh.slice(0,5).forEach(function(t,i){b[i]=String(t||'').slice(0,200)});
-  return {id:String(p.id).slice(0,20),co:String(p.co||'').slice(0,40),dp:String(p.dp).slice(0,60),st:p.st,dy:p.dy.map(Number).filter(function(d){return d>=0&&d<=6}).slice(0,7),sl:(p.sl||[]).map(function(t){return String(t).slice(0,12)}).slice(0,5),sn:Array.isArray(p.sn)?p.sn.map(function(t){return String(t).slice(0,12)}).slice(0,5):null,ob:String(p.ob||'').slice(0,600),bh:b,nb:nb,mo:+p.mo>=12&&+p.mo<=18?+p.mo:12,lg:/^data:image\/(webp|png|jpeg);base64,[A-Za-z0-9+\/=]{20,6000}$/.test(String(p.lg||''))?String(p.lg):''}}
+  return {id:String(p.id).slice(0,20),co:String(p.co||'').slice(0,40),dp:String(p.dp).slice(0,60),st:p.st,dy:p.dy.map(Number).filter(function(d){return d>=0&&d<=6}).slice(0,7),sl:(p.sl||[]).map(function(t){return String(t).slice(0,12)}).slice(0,5),sn:Array.isArray(p.sn)?p.sn.map(function(t){return String(t).slice(0,12)}).slice(0,5):null,ob:String(p.ob||'').slice(0,600),bh:b,nb:nb,mo:+p.mo>=12&&+p.mo<=18?+p.mo:12,lg:/^data:image\/(webp|png|jpeg);base64,[A-Za-z0-9+\/=]{20,6000}$/.test(String(p.lg||''))?String(p.lg):'',rx:rxOk(p.rx)?String(p.rx):''}}
 function joOpen(pre,back){
   bbOpen('관찰자 초대 코드로 들어가기','<p class="note" style="margin:0 0 8px;line-height:1.6">관리자가 보낸 <b>초대 코드(또는 링크)</b>를 붙여 넣거나 <b>QR</b>을 읽으세요. 회사·부서·핵심행동·일정이 자동으로 들어와요.</p><textarea id="joIn" rows="3" style="width:100%;font:12px/1.4 monospace" placeholder="BBS1.… 또는 링크"></textarea><div class="bbrow"><button type="button" class="sm" id="joScan">📷 QR 읽기</button><button type="button" class="primary sm" id="joGo">확인</button></div><div id="joPrev" role="status"></div>'+(back?'<div class="note" style="margin-top:10px">초대 코드가 없나요? 창을 닫으면 <b>모드 선택</b>으로 돌아가요.</div>':''),back?function(){roleClear();roleShow()}:null);
   var inp=$('#joIn'),prev=$('#joPrev');if(pre)inp.value=pre;
@@ -4846,9 +4895,10 @@ function joOpen(pre,back){
   function check(){var c=codeFrom(inp.value);if(!c){bad('코드를 찾지 못했어요. BBS1.로 시작하는 코드를 붙여 넣어 주세요.');return}
     bbUnpack(c).then(function(p0){if(!invOk(p0)){bad('초대 코드가 아니에요. 관리자가 보낸 “초대 코드”인지 확인해 주세요.');return}
       var p=invClean(p0),rs=p.ob.split(/[\n,]+/).map(function(t){return t.trim()}).filter(Boolean),cur=(OBSM&&OBAL)||'';
-      prev.innerHTML=invSum(p)+'<ol class="bbol">'+p.bh.filter(function(t){return t}).map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ol>'
+      prev.innerHTML=(isKakao()?'<div class="note warn" style="margin:6px 0;line-height:1.55">지금 <b>카카오톡 안</b>에서 열렸어요. 입력은 되지만 일부 기능이 막혀요. <b>크롬 등 기본 브라우저</b>에서 열면 더 안정적이에요. <button type="button" class="sm" id="joChrome">🌐 크롬에서 열기</button></div>':'')+invSum(p)+'<ol class="bbol">'+p.bh.filter(function(t){return t}).map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ol>'
         +'<label class="f" for="joAl" style="display:block;margin-top:8px">나는 누구인가요? <span class="note">(이름 대신 별칭도 돼요)</span></label><select id="joAl" style="width:100%;padding:8px;border:1px solid var(--line);border-radius:8px;font:inherit">'+rs.map(function(n){return '<option'+(n===cur?' selected':'')+'>'+esc(n)+'</option>'}).join('')+'<option value="__x">직접 입력…</option></select><input id="joAl2" type="text" maxlength="20" placeholder="이름 또는 별칭" style="width:100%;margin-top:6px;padding:8px;border:1px solid var(--line);border-radius:8px;font:inherit" '+(rs.length?'hidden':'')+' value="'+esc(rs.length?'':cur)+'">'
         +'<div class="bbrow"><button type="button" class="primary" id="joStart">이 코드로 시작하기</button></div><div class="note">시작하면 <b>안전행동·안전대화·우려행동·우려대화만 입력하는 화면</b>이 열려요. 입력은 이 기기에 저장돼요.</div>';
+      var jc=$('#joChrome');if(jc)jc.onclick=function(){extOpen(joinUrl(c))};
       var sel=$('#joAl'),t2=$('#joAl2');sel.onchange=function(){t2.hidden=sel.value!=='__x';if(!t2.hidden)t2.focus()};
       $('#joStart').onclick=function(){var al=sel.value==='__x'||!rs.length?t2.value.trim():sel.value;
         if(!al){bad('이름 또는 별칭을 적어 주세요.');(rs.length?t2:t2).hidden=false;t2.focus();return}
@@ -4862,7 +4912,7 @@ function obJoin(p,alias){
   var pid='o'+fnvH('inv|'+p.id),list=[];try{list=JSON.parse(PRAW.getItem('bbs12_profiles')||'[]')}catch(e){}if(!Array.isArray(list))list=[];
   var pre=function(k){return 'bbs12_p'+pid+'_'+k},old=null;try{old=JSON.parse(PRAW.getItem(pre('generator_v1'))||'null')}catch(e){}
   var s=normSlots(merge(defaults(),old||{}));
-  s.invId=p.id;s.logo=p.lg||'';s.dept=p.dp;s.start=p.st;if(p.dy.length)s.days=p.dy;if(p.sn)s.slotNames=p.sn;if(p.sl.length)s.slots=p.sl;s.observers=p.ob;s.behaviors=p.bh;s.nb=p.nb;s.mo=p.mo;
+  s.invId=p.id;s.logo=p.lg||'';s.dept=p.dp;s.start=p.st;if(p.dy.length)s.days=p.dy;if(p.sn)s.slotNames=p.sn;if(p.sl.length)s.slots=p.sl;s.observers=p.ob;s.behaviors=p.bh;s.nb=p.nb;s.mo=p.mo;s.rx=p.rx||'';
   s=normSlots(s);
   try{PRAW.setItem(pre('generator_v1'),JSON.stringify(s));if(!PRAW.getItem(pre('org_v1')))PRAW.setItem(pre('org_v1'),JSON.stringify({cur:'d1',list:[{id:'d1',n:p.dp}],cyc:1}))}catch(e){fuToast('이 브라우저는 저장이 막혀 있어요. 사생활 보호 모드인지 확인해 주세요.',true);return}
   var name=(p.co&&p.co!==p.dp?p.co+' · ':'')+p.dp,f=false;
@@ -4881,23 +4931,69 @@ function subPayload(){var r=[];Object.keys(S.obs||{}).forEach(function(k){var o=
   r.push([k,{x:o.x?1:0,o:o.o||OBAL,fl:flOf(o)?1:0,sa:c.sa,st:c.st,ua:c.ua,ut:c.ut,t:o.t||'',t2:o.t2||''}])});
   return {v:1,k:'sub',id:S.invId||'',dp:S.dept||'',w:OBAL||'',at:Date.now(),r:r}}
 function subCnt(p){var a=0,b=0,c=0,d=0;p.r.forEach(function(e){var n=e[1];a+=isum(n.sa);b+=isum(n.st);c+=isum(n.ua);d+=n.ut.reduce(function(s,x){return s+x.length},0)});return {a:a,b:b,c:c,d:d}}
+/* ---- 관찰자: 제출 (v1.2) ---- */
+function inApp(){return /KAKAOTALK|NAVER\(inapp|FBAN|FBAV|Instagram|Line\/|DaumApps|; wv\)/i.test(navigator.userAgent||'')}
+function isKakao(){return /KAKAOTALK/i.test(navigator.userAgent||'')}
+function extOpen(url){location.href='kakaotalk://web/openExternal?url='+encodeURIComponent(url)}
+function subUrl(code){return joinUrl(code).replace('#join=','#sub=')}
+function sbText(p,link){return 'BBS 관찰 제출\n'+S.dept+' · '+OBAL+'님 · 관찰 '+p.r.length+'세션\n\n▶ 관리자님, 아래 링크를 열면 바로 가져와요.\n'+link}
 function sbOpen(){if(!OBSM)return;var p=subPayload();
   if(!p.r.length){fuToast('제출할 관찰 기록이 아직 없어요.',true);return}
-  var n=subCnt(p);
+  var n=subCnt(p),ia=inApp(),native=isNativeApp(),rx=rxOk(S.rx);
   bbPack(p).then(function(code){
-    var fits=code.length<=2200,at='';try{var t=+LS.getItem('bbs12_sub_at');if(t)at=new Date(t).toLocaleString('ko-KR')}catch(e){}
+    var link=subUrl(code),fits=code.length<=2200,at='',sv=LS.getItem('bbs12_oa_saved')||'',eAt=+LS.getItem('bbs12_oa_edit')||0,sAt=+LS.getItem('bbs12_sub_at')||0,un=!sAt||eAt>sAt;try{if(sAt)at=new Date(sAt).toLocaleString('ko-KR')}catch(e){}
     bbOpen('관리자에게 제출하기','<div class="bbsum"><b>'+esc(S.dept)+'</b> · '+esc(OBAL)+'님<br>관찰 세션 '+p.r.length+'개 · 안전행동 '+n.a+' · 안전대화 '+n.b+' · 우려행동 '+n.c+' · 우려대화 '+n.d+(at?'<br><span class="note">마지막 제출: '+esc(at)+'</span>':'')+'</div>'
-      +'<div class="note" style="margin:8px 0;line-height:1.6">아래 방법 중 하나로 관리자에게 보내세요. 제출해도 이 기기의 입력은 그대로 남아요. 관찰이 늘면 <b>다시 제출</b>해도 돼요(관리자가 새 내용만 합쳐요).</div>'
-      +'<div class="bbrow"><button type="button" class="primary" id="sbFl">💾 파일로 저장</button><button type="button" id="sbSh">📤 공유(카톡·메일)</button><button type="button" id="sbCp">📋 코드 복사</button>'+(fits?'<button type="button" id="sbQr">🔳 QR로 보이기</button>':'')+'</div>'
-      +(fits?'':'<div class="note">기록이 많아 QR로는 담기지 않아요. 파일·공유·코드를 쓰세요.</div>')+'<div id="sbQrBox"></div>'
-      +'<label class="f" for="sbCode" style="margin-top:10px;display:block">제출 코드</label><textarea id="sbCode" readonly rows="3" style="width:100%;font:12px/1.4 monospace">'+esc(code)+'</textarea>');
-    var mark=function(){try{LS.setItem('bbs12_sub_at',String(Date.now()))}catch(e){}obBarInit()};
-    var nm='BBS_제출_'+String(S.dept).replace(/[^\w가-힣]+/g,'_')+'_'+String(OBAL).replace(/[^\w가-힣]+/g,'_')+'_'+iso(new Date())+'.txt';
-    $('#sbFl').onclick=function(){saveFile(new Blob([code],{type:'text/plain'}),nm,function(ok,where){saveMsg('제출')(ok,where);if(ok)mark()})};
-    $('#sbSh').onclick=function(){bbShare('BBS 관찰 제출 · '+S.dept+' · '+OBAL,'BBS 관찰 제출 코드예요. 관리자 화면의 “제출 가져오기”에 붙여 넣어 주세요.\n\n'+code);mark()};
-    $('#sbCp').onclick=function(){bbCopy(code,'제출 코드를 복사했어요. 카톡·메일에 붙여 넣어 보내세요.');mark()};
-    if(fits)$('#sbQr').onclick=function(){var s=qrSvg(code,340);$('#sbQrBox').innerHTML=s?'<div class="bbqr">'+s+'</div><div class="note" style="text-align:center">관리자 화면의 <b>📷 QR 읽기</b>로 비춰 주세요.</div>':'<div class="note bad">QR을 만들지 못했어요.</div>';if(s)mark()}
+      +'<div class="sb-ok">✅ 입력은 이 기기에 자동 저장돼 있어요'+(sv?' ('+esc(sv)+')':'')+'</div>'
+      +'<div id="sbMsg" role="status" aria-live="polite"></div>'
+      +'<button type="button" class="oa-go sb-big" id="sbSend">'+(rx?'📡 관리자에게 바로 보내기':'📤 관리자에게 보내기')+'</button>'
+      +(rx?'<button type="button" class="sb-alt" id="sbShare" hidden>📤 카톡·문자로 보내기</button>':'')
+      +'<div class="note" style="margin:8px 0;line-height:1.6">'+(rx?'누르면 <b>관리자에게 바로 전송</b>돼요. 관리자는 프로그램을 열면 자동으로 받아요. 관찰이 늘면 <b>다시 눌러도</b> 돼요(새 내용만 합쳐요).':'누르면 <b>카톡·문자·메일</b> 중 보낼 앱을 고르는 창이 떠요. 관리자가 받은 <b>링크를 열면 바로 가져와요.</b> 관찰이 늘면 <b>다시 보내도</b> 돼요(새 내용만 합쳐요).')+'</div>'
+      +(ia?'<div class="note warn">지금 <b>카카오톡 등 앱 안</b>에서 열린 화면이라 <b>파일 저장</b>은 막혀 있어요.'+(rx?'':' 위 <b>보내기</b>는 그대로 돼요.')+'</div>':'')
+      +'<details id="sbMore"><summary>'+(rx?'카톡·문자·메일 등 다른 방법으로 보내기':'다른 방법으로 보내기')+'</summary><div class="bbrow"><button type="button" id="sbSms">💬 문자로</button><button type="button" id="sbMail">✉️ 메일로</button><button type="button" id="sbLk">🔗 링크 복사</button><button type="button" id="sbCp">📋 코드 복사</button>'+(fits?'<button type="button" id="sbQr">🔳 QR로 보이기</button>':'')+(ia?'':'<button type="button" id="sbFl">💾 파일로 저장</button>')+'</div>'+(fits?'':'<div class="note">기록이 많아 QR로는 담기지 않아요.</div>')+'<div id="sbQrBox"></div>'
+      +'<label class="f" for="sbCode" style="margin-top:8px;display:block">제출 코드</label><textarea id="sbCode" readonly rows="3" style="width:100%;font:12px/1.4 monospace">'+esc(code)+'</textarea></details>');
+    var mark=function(){try{LS.setItem('bbs12_sub_at',String(Date.now()));LS.removeItem('bbs12_rx_pend')}catch(e){}obBarInit();try{oa.noScroll=true;oaRender()}catch(e){}},
+      msg=function(t,bad){var m=$('#sbMsg');if(!m)return;m.textContent=t;m.className='sb-msg'+(bad?' bad':' good')},
+      nm='BBS_제출_'+String(S.dept).replace(/[^\w가-힣]+/g,'_')+'_'+String(OBAL).replace(/[^\w가-힣]+/g,'_')+'_'+iso(new Date())+'.txt',
+      text=sbText(p,link),title='BBS 관찰 제출 · '+S.dept+' · '+OBAL;
+    function backup(){if(ia||native)return false;try{var u=URL.createObjectURL(new Blob([code],{type:'text/plain'})),a=document.createElement('a');a.href=u;a.download=nm;document.body.appendChild(a);a.click();setTimeout(function(){a.remove();URL.revokeObjectURL(u)},1500);return true}catch(e){return false}}
+    function manual(why){var d=$('#sbMore');if(d)d.open=true;bbCopy(text,'링크를 복사했어요. 카톡·문자에서 관리자에게 붙여 넣어 보내세요.');mark();msg((why||'')+'링크를 복사했어요. 카톡·문자 대화창에 붙여 넣어 관리자에게 보내세요.')}
+    function shareFlow(){var bk=backup(),ok=function(){mark();msg('✅ 보냈어요. 관리자가 링크를 열면 바로 가져와요.'+(bk?' 이 기기에도 파일로 저장했어요(다운로드 폴더).':''))},Sh=native&&capPlug('Share');
+      if(Sh){Sh.share({title:title,text:text,dialogTitle:'관리자에게 보낼 앱을 고르세요'}).then(ok,function(){})}
+      else if(navigator.share){navigator.share({title:title,text:text}).then(ok,function(e){if(e&&e.name==='AbortError')return;manual('공유창을 열지 못했어요. ')})}
+      else manual('이 화면에는 공유창이 없어요. ')}
+    function direct(){var b=$('#sbSend');b.disabled=true;msg('관리자에게 보내는 중…');
+      rxSend(code,p).then(function(r){var bk=backup();mark();
+        msg(r==='ok'?'✅ 관리자에게 바로 보냈어요. 관리자가 앱을 열면 자동으로 받아요.'+(bk?' 이 기기에도 파일로 저장했어요(다운로드 폴더).':''):'✅ 보냈어요. (이 화면에서는 도착 확인을 못 읽어요. 관리자가 앱을 열면 받아요.)'+(bk?' 이 기기에도 파일로 저장했어요.':''));
+        b.textContent='📡 다시 보내기'},function(e){
+        try{LS.setItem('bbs12_rx_pend','1')}catch(x){}
+        msg('바로 보내지 못했어요: '+(e&&e.message||'알 수 없는 오류')+'. 연결되면 자동으로 다시 보내요. 급하면 아래 “카톡·문자로 보내기”를 누르세요.',true);
+        var s=$('#sbShare');if(s)s.hidden=false;var d=$('#sbMore');if(d)d.open=true}).then(function(){b.disabled=false})}
+    $('#sbSend').onclick=rx?direct:shareFlow;
+    var sh=$('#sbShare');if(sh)sh.onclick=shareFlow;
+    $('#sbSms').onclick=function(){mark();var ios=/iPhone|iPad/.test(navigator.userAgent||'');location.href='sms:'+(ios?'&':'?')+'body='+encodeURIComponent(text)};
+    $('#sbMail').onclick=function(){mark();location.href='mailto:?subject='+encodeURIComponent(title)+'&body='+encodeURIComponent(text)};
+    $('#sbLk').onclick=function(){bbCopy(text,'링크를 복사했어요. 카톡·문자에 붙여 넣어 보내세요.');mark()};
+    $('#sbCp').onclick=function(){bbCopy(code,'제출 코드를 복사했어요. 관리자 화면의 “제출 가져오기”에 붙여 넣게 하세요.');mark()};
+    if(fits)$('#sbQr').onclick=function(){var s=qrSvg(code,340);$('#sbQrBox').innerHTML=s?'<div class="bbqr">'+s+'</div><div class="note" style="text-align:center">관리자 화면의 <b>📷 QR 읽기</b>로 비춰 주세요.</div>':'<div class="note bad">QR을 만들지 못했어요.</div>';if(s)mark()};
+    var fl=$('#sbFl');if(fl)fl.onclick=function(){saveFile(new Blob([code],{type:'text/plain'}),nm,function(ok,where){saveMsg('제출')(ok,where);if(ok)mark()})};
+    if(rx){if(un)setTimeout(direct,60);else msg('이미 보냈어요('+at+'). 새로 입력한 내용이 없어요. 필요하면 “다시 보내기”를 누르세요.');if(!un)$('#sbSend').textContent='📡 다시 보내기'}
   },function(e){fuToast('제출 코드를 만들지 못했어요: '+(e&&e.message||e),true)})}
+/* ---- 관리자: 제출 링크(#sub=)로 바로 가져오기 ---- */
+function hashSub(){var m=/[#&]sub=(BBS[01]\.[A-Za-z0-9_-]+)/.exec(location.hash||'');if(!m)return;var code=m[1];
+  try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
+  try{sessionStorage.setItem(GSK,'1')}catch(e){}
+  function cpBtn(){var b=$('#hsCp');if(b)b.onclick=function(){bbCopy(code,'제출 코드를 복사했어요. 관리자 프로그램의 “제출 가져오기”에 붙여 넣으세요.')}}
+  if(OBSM){bbOpen('제출 링크는 관리자용이에요','<p class="note" style="line-height:1.6">이 기기는 지금 <b>관찰자 모드</b>예요. 관리자가 쓰는 기기에서 이 링크를 열어 주세요.</p><div class="bbrow"><button type="button" id="hsCp">📋 제출 코드 복사</button><button type="button" class="primary" id="hsMode">🔄 관리자 모드로 바꾸기</button></div>');cpBtn();$('#hsMode').onclick=function(){bbClose();obExit()};return}
+  bbUnpack(code).then(function(p){
+    if(!p||p.v!==1||p.k!=='sub'||!Array.isArray(p.r))throw new Error('제출 링크가 아니에요.');
+    var n=subCnt(p),mine=!!S.invId&&p.id===S.invId,h='<div class="bbsum"><b>'+esc(String(p.dp||'').slice(0,40))+'</b> · '+esc(String(p.w||'(이름 없음)').slice(0,20))+'님<br>관찰 세션 '+p.r.length+'개 · 안전행동 '+n.a+' · 안전대화 '+n.b+' · 우려행동 '+n.c+' · 우려대화 '+n.d+'</div>';
+    if(mine){h+='<div class="bbrow"><button type="button" class="primary" id="hsGo">📥 지금 가져오기</button><button type="button" id="hsNo">닫기</button></div><div id="hsRes" class="note" role="status"></div>';
+      bbOpen('관찰자 제출이 도착했어요',h);$('#hsNo').onclick=bbClose;
+      $('#hsGo').onclick=function(){$('#hsGo').disabled=true;subRun(code).then(function(){var t=$('#subMsg')?$('#subMsg').textContent:'';var r=$('#hsRes');if(r){r.textContent=t||'가져왔어요.';r.className='note good'}$('#hsGo').hidden=true;var b=document.createElement('button');b.type='button';b.className='primary';b.textContent='📒 관찰일지 보기';b.onclick=function(){bbClose();tabGo('log')};$('#hsNo').parentNode.insertBefore(b,$('#hsNo'))})}}
+    else{var k=isKakao()&&!S.invId;
+      h+='<div class="note bad" style="line-height:1.6">'+(k?'지금 <b>카카오톡 안 브라우저</b>로 열려서 관리자 데이터가 없어요. <b>크롬 등 기본 브라우저</b>에서 다시 열거나, 아래 코드를 복사해 <b>관리자 프로그램</b>의 “제출 가져오기”에 붙여 넣으세요.':'이 브라우저·기기의 관리자 데이터와 맞지 않아요. <b>“'+esc(String(p.dp||'').slice(0,30))+'” 부서가 열려 있는 관리자 화면</b>(PC 설치형, 원래 쓰던 브라우저 등)에서 열거나, 아래 코드를 복사해 그 화면의 “제출 가져오기”에 붙여 넣으세요.')+'</div><div class="bbrow"><button type="button" class="primary" id="hsCp">📋 제출 코드 복사</button>'+(isKakao()?'<button type="button" id="hsOut">🌐 크롬에서 열기</button>':'')+'</div>';
+      bbOpen('제출이 도착했어요',h);cpBtn();var o=$('#hsOut');if(o)o.onclick=function(){extOpen(subUrl(code))}}
+  },function(e){fuToast('제출 링크를 읽지 못했어요: '+(e&&e.message||e),true)})}
 function obBarInit(){var b=$('#obBar');if(!b)return;b.hidden=!OBSM;if(!OBSM)return;
   var at='';try{var t=+LS.getItem('bbs12_sub_at');if(t)at=' · 마지막 제출 '+new Date(t).toLocaleString('ko-KR')}catch(e){}
   b.innerHTML='<b>🧑‍🔧 관찰자 모드</b> · '+esc(S.dept||'')+' · <b>'+esc(OBAL)+'</b>님 <span class="note">— 안전행동·안전대화·우려행동·우려대화만 입력해요. 입력은 이 기기에 저장되고, 관찰 뒤 <b>📤 제출하기</b>로 관리자에게 보내요'+esc(at)+'</span>'}
@@ -4999,14 +5095,14 @@ document.querySelectorAll('#roleSel [data-role]').forEach(function(b){b.onclick=
 $('#btnRole').onclick=function(){roleShow()};
 function roleInit(){
   if(OBSM){oaShow();return}
-  if(/[#&]join=/.test(location.hash||''))return;
+  if(/[#&](join|sub)=/.test(location.hash||''))return;
   if(navigator.webdriver&&!/[?&]chooser=1/.test(location.search)){gateAuto();return}
   var cur=roleGet()||roleSess();
   if(cur==='admin'){gateAuto();return}
   if(cur==='obs'){obEnter();return}
   roleShow()}
 /* ---- 관찰자 몰입형 화면 ---- */
-var oa={key:'',ready:false,wl:null};
+var oa={key:'',ready:false,wl:null,bi:0};
 var OAF=['sa','st','ua','ut'],OAC={sa:'s',st:'t',ua:'c',ut:'u'},OAI={sa:'👍',st:'💬',ua:'⚠️',ut:'🗣️'};
 function oaDates(){var m={},out=[];sessAll(S).forEach(function(x){var d=iso(x.date);if(!m[d]){m[d]={d:d,w:x.w,dw:x.dw,date:x.date,ss:[]};out.push(m[d])}m[d].ss.push(x)});return out}
 function oaHas(x){var o=S.obs[x.key];return !!o&&(!!o.x||rowTot(cntOf(o))>0)}
@@ -5019,33 +5115,44 @@ function oaTile(f,i,k){var q=QUOTA[f],n=f==='ut'?k.ut[i].length:k[f][i],capv=f==
   for(j=0;j<q.max;j++)pips+='<i'+(j<n?' on':'')+'></i>';
   var hint=off?(f==='st'?'안전행동 먼저':'우려행동 먼저'):(full?(n>=q.max?'최대 '+q.max+'건':(f==='st'?'안전행동 수만큼':'우려행동 수만큼')):'권장 '+q.rng+'건'),a=' data-f="'+f+'" data-i="'+i+'"';
   return '<div class="oa-t '+OAC[f]+(off?' off':'')+(full?' full':'')+'" data-tile="'+f+i+'"><button type="button" class="oa-tap" data-oa="1"'+a+' aria-label="행동 '+(i+1)+' '+q.lab+' 늘리기, 현재 '+n+'건"'+(off?' aria-disabled="true"':'')+'><span class="oa-lab"><em>'+OAI[f]+'</em>'+q.lab+'</span><b class="oa-n">'+n+'</b><span class="oa-pips">'+pips+'</span><span class="oa-rec">'+hint+'</span></button><button type="button" class="oa-m" data-oa="-1"'+a+(n?'':' disabled')+' aria-label="행동 '+(i+1)+' '+q.lab+' 줄이기">−</button></div>'}
+function oaRel(d,t){var n=Math.round((new Date(d+'T00:00:00')-new Date(t+'T00:00:00'))/864e5);return n===0?'오늘':n===-1?'어제':n===1?'내일':''}
 function oaRender(){
   var D=oaDates(),all=sessAll(S),map={};all.forEach(function(x){map[x.key]=x});
-  var main=$('#oaMain');
+  var main=$('#oaMain'),pg=$('#oaPg');
   $('#oaDept').textContent=S.dept||'';$('#oaWho').textContent=OBAL;brandRender();
   var co=PNAME&&S.dept&&PNAME.indexOf(' · ')>0?PNAME.split(' · ')[0]:'';$('#oaCo').textContent=co||'BBS 행동기반안전';
-  if(!all.length){main.innerHTML='<div class="oa-empty">관찰 일정이 아직 없어요.<br>관리자에게 일정 확인을 요청해 주세요.</div>';$('#oaDays').innerHTML='';$('#oaSlots').innerHTML='';$('#oaMeta').innerHTML='';return}
+  if(!all.length){main.innerHTML='<div class="oa-empty">관찰 일정이 아직 없어요.<br>관리자에게 일정 확인을 요청해 주세요.</div>';$('#oaDays').innerHTML='';$('#oaSlots').innerHTML='';$('#oaMeta').innerHTML='';$('#oaWk').textContent='';pg.hidden=true;return}
   if(!oa.key||!map[oa.key])oa.key=oaPick(D);
-  var cur=map[oa.key],cd=iso(cur.date),dsel=D.filter(function(d){return d.d===cd})[0].ss,done=dsel.filter(oaHas).length,pct=Math.round(done/dsel.length*100);
+  var cur=map[oa.key],cd=iso(cur.date),di=0;D.forEach(function(d,x){if(d.d===cd)di=x});
+  var dd=D[di],dsel=dd.ss,done=dsel.filter(oaHas).length,pct=Math.round(done/dsel.length*100);
   var ring=$('#oaRing');ring.style.setProperty('--p',pct);ring.innerHTML='<b>'+done+'</b><small>/'+dsel.length+'</small>';ring.title=cd+' 시간대 '+done+'/'+dsel.length+' 기록';
-  var today=iso(new Date());
-  $('#oaDays').innerHTML=D.map(function(d){var n=d.ss.filter(oaHas).length,st=n===0?'':n===d.ss.length?' full':' part';
-    return '<button type="button" class="oa-d'+(d.d===cd?' on':'')+st+(d.d===today?' today':'')+'" data-od="'+d.d+'" aria-label="'+d.d+' '+d.w+'주차'+(d.d===today?' 오늘':'')+'" aria-pressed="'+(d.d===cd)+'"><small>'+(d.d===today?'오늘':d.w+'주')+'</small><b>'+(+d.d.slice(5,7))+'/'+(+d.d.slice(8))+'</b><span>'+DAYN[d.dw]+'</span><i></i></button>'}).join('');
-  var dd=D.filter(function(d){return d.d===cd})[0];
+  var today=iso(new Date()),st0=Math.max(0,Math.min(di-2,D.length-5)),win=D.slice(st0,st0+5);
+  $('#oaDays').innerHTML='<button type="button" class="oa-d cal" data-oall="1" aria-label="전체 날짜 보기"><b>📅</b><span>전체</span></button>'+win.map(function(d){var n=d.ss.filter(oaHas).length,st=n===0?'':n===d.ss.length?' full':' part',rel=oaRel(d.d,today);
+    return '<button type="button" class="oa-d'+(d.d===cd?' on':'')+st+(d.d===today?' today':'')+'" data-od="'+d.d+'" aria-label="'+d.d+' '+d.w+'주차'+(rel?' '+rel:'')+'" aria-pressed="'+(d.d===cd)+'"><small>'+(rel||d.w+'주')+'</small><b>'+(+d.d.slice(5,7))+'/'+(+d.d.slice(8))+'</b><span>'+DAYN[d.dw]+'</span><i></i></button>'}).join('');
   $('#oaSlots').innerHTML=dd.ss.map(function(x){return '<button type="button" class="oa-s'+(x.key===oa.key?' on':'')+(oaHas(x)?' has':'')+'" data-os="'+esc(x.key)+'" aria-pressed="'+(x.key===oa.key)+'">'+esc(x.slot)+(oaHas(x)?' ✓':'')+'</button>'}).join('');
-  $('#oaMeta').innerHTML='<b>'+cur.w+'주차</b> · '+(cur.w<=6?'기준선 기간 (대화는 7주부터)':'정식 관찰')+(cur.def?' · 지정 관찰자 '+esc(cur.def):'');
-  var o=S.obs[oa.key]||{},k=cntOf(o),h='',beh=S.behaviors,nb=NB(),shown=0,i;
-  for(i=0;i<nb;i++){var t=String(beh[i]||'').trim();if(!t)continue;shown++;
-    h+='<section class="oa-card"><div class="oa-bn"><span class="oa-no">'+(i+1)+'</span><span>'+esc(t)+'</span></div><div class="oa-grid">'+OAF.map(function(f){return oaTile(f,i,k)}).join('')+'</div>';
+  var wk=cur.w+'주차';
+  $('#oaMeta').innerHTML='<b>'+cur.w+'주차</b> · '+(cur.w<=6?'기준선 기간 (대화는 7주부터)':'정식 관찰')+(cur.def?' · 지정 관찰자 '+esc(cur.def):'');$('#oaWk').textContent=wk;
+  var o=S.obs[oa.key]||{},k=cntOf(o),h='',beh=S.behaviors,nb=NB(),idx=[],i,p;
+  for(i=0;i<nb;i++)if(String(beh[i]||'').trim())idx.push(i);
+  if(oa.bi>=idx.length)oa.bi=Math.max(0,idx.length-1);if(oa.bi<0)oa.bi=0;
+  idx.forEach(function(i,pos){var t=String(beh[i]||'').trim();
+    h+='<section class="oa-card'+(pos===oa.bi?' on':'')+'" data-bi="'+pos+'"><div class="oa-bn" title="'+esc(t)+'"><span class="oa-no">'+(i+1)+'</span><span class="oa-bt">'+esc(t)+'</span></div><div class="oa-grid">'+OAF.map(function(f){return oaTile(f,i,k)}).join('')+'</div>';
     if(k.ut[i].length)h+='<div class="oa-bars">'+k.ut[i].map(function(b,j){return '<span class="oa-bc"><em>장애요인</em>'+esc(b)+'<button type="button" data-orm="'+j+'" data-i="'+i+'" aria-label="우려대화 '+(j+1)+' 삭제">✕</button></span>'}).join('')+'</div>';
-    h+='</section>'}
-  if(!shown)h='<div class="oa-empty">핵심행동이 아직 없어요.<br>관리자에게 문의해 주세요.</div>';
+    h+='</section>'});
+  if(!idx.length)h='<div class="oa-empty">핵심행동이 아직 없어요.<br>관리자에게 문의해 주세요.</div>';
   main.innerHTML=h;
+  if(idx.length>1){pg.hidden=false;
+    pg.innerHTML='<button type="button" class="oa-pb" data-opg="-1" aria-label="이전 핵심행동"'+(oa.bi<=0?' disabled':'')+'>‹</button><div class="oa-dots" role="group" aria-label="핵심행동 고르기">'+idx.map(function(i,pos){var has=k.sa[i]+k.st[i]+k.ua[i]+k.ut[i].length>0;return '<button type="button" class="oa-dt'+(pos===oa.bi?' on':'')+(has?' has':'')+'" data-opi="'+pos+'" aria-label="핵심행동 '+(i+1)+(has?' 기록 있음':'')+'" aria-pressed="'+(pos===oa.bi)+'">'+(i+1)+'</button>'}).join('')+'</div><button type="button" class="oa-pb" data-opg="1" aria-label="다음 핵심행동"'+(oa.bi>=idx.length-1?' disabled':'')+'>›</button>'}
+  else{pg.hidden=true;pg.innerHTML=''}
   var tot=rowTot(k),eAt=+LS.getItem('bbs12_oa_edit')||0,sAt=+LS.getItem('bbs12_sub_at')||0,un=eAt>sAt,sv=LS.getItem('bbs12_oa_saved')||'';
   $('#oaSum').innerHTML='이 시간대 <b>'+tot+'건</b> 기록'+(sv?' · <span class="oa-sv">자동 저장됨 ✓ '+esc(sv)+'</span>':'');
   var sb=$('#oaSubmit');sb.classList.toggle('un',un);sb.innerHTML='📤 제출하기'+(un?'<i class="oa-dot" aria-hidden="true"></i>':'');sb.title=un?'제출하지 않은 입력이 있어요':'';
-  var act=$('#oaDays .on');if(act&&act.scrollIntoView&&!oa.noScroll){try{var bx=$('#oaDays');bx.scrollLeft=act.offsetLeft-bx.clientWidth/2+act.clientWidth/2}catch(e){}}
   oa.noScroll=false}
+function oaDatesSheet(){var D=oaDates(),cd=oa.key?iso((sessAll(S).filter(function(x){return x.key===oa.key})[0]||{date:new Date()}).date):'',today=iso(new Date()),W={},wl=[];
+  D.forEach(function(d){if(!W[d.w]){W[d.w]=[];wl.push(d.w)}W[d.w].push(d)});
+  oaSheet('날짜 고르기','<div class="oa-wks">'+wl.map(function(w){return '<div class="oa-wk"><b>'+w+'주차</b><div class="oa-wd">'+W[w].map(function(d){var n=d.ss.filter(oaHas).length,st=n===0?'':n===d.ss.length?' full':' part';return '<button type="button" class="oa-d'+(d.d===cd?' on':'')+st+(d.d===today?' today':'')+'" data-od="'+d.d+'"><small>'+(oaRel(d.d,today)||'')+'</small><b>'+(+d.d.slice(5,7))+'/'+(+d.d.slice(8))+'</b><span>'+DAYN[d.dw]+'</span><i></i></button>'}).join('')+'</div></div>'}).join('')+'</div>');
+  $('#oaShB').onclick=function(e){var b=e.target.closest('[data-od]');if(!b)return;oaGoDate(b.dataset.od);oaShut()}}
+function oaGoDate(ds){var d=oaDates().filter(function(x){return x.d===ds})[0];if(!d)return;var u=d.ss.filter(function(x){return !oaHas(x)})[0];oa.key=(u||d.ss[0]).key;oaRender()}
 function oaDeny(f,i,msg){oaVib([10,40,10]);try{sfx('deny')}catch(e){}fuToast(msg,true);var t=document.querySelector('[data-tile="'+f+i+'"]');if(t){t.classList.remove('shake');void t.offsetWidth;t.classList.add('shake')}}
 function oaCommit(key,mut){
   var o=S.obs[key]||{x:false,o:'',c:['','','','',''],f:false,fl:false,d:['','','','',''],b:['','','','',''],t:'',t2:''},k=cntOf(o);mut(k);clampK(k);
@@ -5082,7 +5189,13 @@ function oaMenu(){var l=obProfiles().filter(function(x){return x.id!==PID});
     else if(m==='help')oaSheet('사용 안내','<ol class="bbol"><li>위쪽에서 <b>날짜</b>와 <b>시간대</b>를 고르세요.</li><li>핵심행동마다 본 만큼 칸을 <b>톡</b> 눌러요. 줄이려면 <b>−</b>.</li><li>우려대화는 <b>장애요인(원인)</b>을 함께 골라요.</li><li>입력은 <b>자동 저장</b>돼요(이 기기에). 관찰이 끝나면 <b>📤 제출하기</b>로 관리자에게 보내요.</li></ol>')}}
 $('#oaMain').addEventListener('click',function(e){var b=e.target.closest('[data-oa]');if(b){oaTap(b.dataset.f,+b.dataset.i,+b.dataset.oa);return}
   var r=e.target.closest('[data-orm]');if(r){var i=+r.dataset.i,j=+r.dataset.orm;oaCommit(oa.key,function(k){k.ut[i].splice(j,1)});oaVib(8);oa.noScroll=true;oaRender()}});
-$('#oaDays').addEventListener('click',function(e){var b=e.target.closest('[data-od]');if(!b)return;var d=oaDates().filter(function(x){return x.d===b.dataset.od})[0];if(!d)return;var u=d.ss.filter(function(x){return !oaHas(x)})[0];oa.key=(u||d.ss[0]).key;oaRender()});
+$('#oaDays').addEventListener('click',function(e){if(e.target.closest('[data-oall]')){oaDatesSheet();return}var b=e.target.closest('[data-od]');if(!b)return;oaGoDate(b.dataset.od)});
+$('#oaPg').addEventListener('click',function(e){var b=e.target.closest('[data-opg],[data-opi]');if(!b||b.disabled)return;var n=document.querySelectorAll('#oaMain .oa-card').length;oa.bi=b.dataset.opi!=null?+b.dataset.opi:Math.max(0,Math.min(n-1,oa.bi+(+b.dataset.opg)));oaVib(6);oa.noScroll=true;oaRender()});
+(function(){var x0=0,y0=0,t0=0;var m=$('#oaMain');
+  m.addEventListener('touchstart',function(e){var t=e.touches[0];x0=t.clientX;y0=t.clientY;t0=Date.now()},{passive:true});
+  m.addEventListener('touchend',function(e){var t=e.changedTouches[0],dx=t.clientX-x0,dy=t.clientY-y0,n=document.querySelectorAll('#oaMain .oa-card').length;
+    if(n<2||Date.now()-t0>700||Math.abs(dx)<64||Math.abs(dx)<Math.abs(dy)*2)return;
+    var nb=Math.max(0,Math.min(n-1,oa.bi+(dx<0?1:-1)));if(nb===oa.bi)return;oa.bi=nb;oaVib(6);oa.noScroll=true;oaRender()},{passive:true})})();
 $('#oaSlots').addEventListener('click',function(e){var b=e.target.closest('[data-os]');if(!b)return;oa.key=b.dataset.os;oa.noScroll=true;oaRender()});
 $('#oaSubmit').onclick=sbOpen;$('#oaMenu').onclick=oaMenu;
 function oaWake(){try{if(navigator.wakeLock&&document.visibilityState==='visible'&&!oa.wl){navigator.wakeLock.request('screen').then(function(l){oa.wl=l;l.addEventListener('release',function(){oa.wl=null})},function(){})}}catch(e){}}
@@ -5090,8 +5203,10 @@ document.addEventListener('visibilitychange',function(){if(OBSM&&document.visibi
 function oaShow(){if(oa.ready)return;oa.ready=true;$('#obApp').hidden=false;oaRender();document.addEventListener('pointerdown',oaWake,{once:true})}
 $('#btnLogo').onclick=logoOpen;
 /* ---------- 버전 표시 · 새 버전 알림 · 관리자 첫 설정 안내(게이트) ---------- */
-var APP_VER='1.1.1',APP_DATE='2026-11-30',
+var APP_VER='1.3.0',APP_DATE='2026-11-30',
 CHLOG=[
+ {v:'1.3.0',d:'2026-11-30',t:['자동 전송·자동 수신(선택): 관리자가 구글 시트를 한 번 연결해 두면 관찰자가 제출하기만 눌러도 바로 도착하고, 관리자는 앱을 열면 자동으로 관찰일지에 합쳐져요','전송이 안 될 때는 연결이 돌아오면 자동으로 다시 보내고, 급하면 카톡·문자로 보내는 기존 방법을 그대로 쓸 수 있어요']},
+ {v:'1.2.0',d:'2026-11-30',t:['관찰자 화면: 머리글·날짜·시간대를 압축하고, 핵심행동을 한 번에 하나씩 큼직한 4칸(안전행동·안전대화·우려행동·우려대화)으로 화면 가운데에 배치 · 좌우로 넘기기','날짜는 오늘 기준 앞뒤 5개만 보이고, 📅로 전체 날짜를 골라요','제출: 📤 한 번으로 카톡·문자·메일에 링크를 보내고, 관리자가 링크를 열면 바로 가져오기 창이 떠요','카카오톡 안에서 막히던 파일 저장 오류를 없애고 안내를 넣었어요 · 제출할 때 이 기기에도 자동 저장']},
  {v:'1.1.1',d:'2026-11-30',t:['모든 화면 하단(관리자·모드 선택·관찰자)에 저작권 문구를 표시해요']},
  {v:'1.1.0',d:'2026-11-30',t:['관리자 첫 설정 안내: 로고·부서명·팀 인원·관찰 일정·관찰자·핵심행동을 순서대로 안내하고, 빠진 게 있으면 팝업으로 알려 줘요','필수 설정을 마치기 전에는 관찰일지·위원회·후속관리·결과보고서 탭과 초대 코드 만들기가 열리지 않아요','위쪽 버튼을 “🔑 관찰자 초대 코드 만들기”로 바꾸고, 관찰자 입장 버튼은 따로 나눴어요','버전 표시·버전 정보·새 버전 알림을 넣고, 저장 파일(JSON)에 버전을 기록해요']},
  {v:'1.0.0',d:'2026-11',t:['관찰자 모드: 초대 코드·QR, 제출 코드·파일, 가져오기','관리자/관찰자 선택·기억, 회사 로고, 관찰자 모바일 몰입 화면','웹(PWA)·안드로이드·윈도우 설치형 배포']}];
@@ -5155,7 +5270,7 @@ function gateOpen(why){
 function gateGo(i){bbClose();
   if(i===0){logoOpen();bbCb=function(){setTimeout(function(){gateOpen()},60)};return}
   setTimeout(function(){setupGo(GITEMS[i].i)},60)}
-function gateAuto(){if(!GATE_ON||OBSM)return;var s='';try{s=sessionStorage.getItem(GSK)||''}catch(e){}if(s)return;
+function gateAuto(){if(!GATE_ON||OBSM||/[#&]sub=/.test(location.hash||''))return;var s='';try{s=sessionStorage.getItem(GSK)||''}catch(e){}if(s)return;
   var miss=gateMissing().length>0;if(!miss&&(S.logo||gateSkip()))return;
   try{sessionStorage.setItem(GSK,'1')}catch(e){}
   setTimeout(function(){if(document.body.classList.contains('rsopen')||OBSM)return;
@@ -5167,7 +5282,107 @@ tabGo=function(t,ns){
     return _tg0('info',true)}
   return _tg0(t,ns)};
 $('#btnInvTop').onclick=function(){invOpen()};
+setTimeout(hashSub,300);window.addEventListener('hashchange',hashSub);
 
+/* ---------- 자동 수신(선택): 관리자 구글 시트 + Apps Script 우체통 ---------- */
+var RX_RE=/^https:\/\/script\.google\.com\/(?:a\/macros\/[A-Za-z0-9.-]+\/|macros\/)s\/[A-Za-z0-9_-]{10,200}\/exec$/;
+function rxOk(u){return RX_RE.test(String(u||''))}
+function rxKeyNew(){var a='abcdefghijkmnpqrstuvwxyz23456789',s='',i;try{var b=new Uint8Array(20);crypto.getRandomValues(b);for(i=0;i<20;i++)s+=a[b[i]%a.length]}catch(e){for(i=0;i<20;i++)s+=a[Math.floor(Math.random()*a.length)]}return s}
+function rxScript(key){return [
+"// BBS 행동기반안전 — 제출 우체통 (관리자 구글 시트용)",
+"var KEY='"+key+"';",
+"var SHEET='제출';",
+"function sh_(){var ss=SpreadsheetApp.getActiveSpreadsheet(),s=ss.getSheetByName(SHEET);",
+"  if(!s){s=ss.insertSheet(SHEET);s.getRange('C:F').setNumberFormat('@');s.appendRow(['t','시각','부서ID','부서','관찰자','코드'])}return s}",
+"function out_(o){return ContentService.createTextOutput(JSON.stringify(o)).setMimeType(ContentService.MimeType.JSON)}",
+"function t_(x,n){x=String(x||'').slice(0,n);return /^[=+\\-@]/.test(x)?\"'\"+x:x}",
+"function doPost(e){try{",
+"  var d=JSON.parse(e.postData.contents),id=String(d.id||''),code=String(d.code||'');",
+"  if(!/^[A-Za-z0-9_-]{1,20}$/.test(id)||!/^BBS[01]\\.[A-Za-z0-9_-]+$/.test(code)||code.length>40000)return out_({ok:false,err:'형식 오류'});",
+"  var lock=LockService.getScriptLock();lock.waitLock(10000);",
+"  try{var s=sh_(),n=s.getLastRow();",
+"    if(n>1){var f=Math.max(2,n-29),v=s.getRange(f,6,n-f+1,1).getValues();for(var i=0;i<v.length;i++)if(String(v[i][0])===code)return out_({ok:true,dup:true})}",
+"    s.appendRow([Date.now(),new Date(),id,t_(d.dp,60),t_(d.w,30),code])}finally{lock.releaseLock()}",
+"  return out_({ok:true})}catch(err){return out_({ok:false,err:String(err)})}}",
+"function doGet(e){var p=e.parameter||{};",
+"  if(p.ping)return out_({ok:true,v:1,keyOk:p.key===KEY});",
+"  if(p.key!==KEY)return out_({ok:false,err:'key'});",
+"  var s=sh_(),n=s.getLastRow(),rows=[];",
+"  if(n>1){var v=s.getRange(2,1,n-1,6).getValues(),since=+p.since||0;",
+"    for(var i=0;i<v.length&&rows.length<200;i++)if(String(v[i][2])===String(p.id)&&+v[i][0]>since)rows.push({t:+v[i][0],w:String(v[i][4]),code:String(v[i][5])})}",
+"  return out_({ok:true,rows:rows})}"].join('\n')}
+/* 관찰자 → 전송. 'ok'(서버 확인) / 'sent'(확인 불가 전송) */
+function rxSend(code,p){
+  var body=JSON.stringify({k:'bbs-sub',id:S.invId,dp:S.dept,w:OBAL,n:p.r.length,code:code});
+  if(navigator.onLine===false)return Promise.reject(new Error('인터넷에 연결돼 있지 않아요'));
+  var ctl=window.AbortController?new AbortController():null,tm=setTimeout(function(){if(ctl)ctl.abort()},15000),hd={'Content-Type':'text/plain;charset=utf-8'};
+  var o1={method:'POST',headers:hd,body:body};if(ctl)o1.signal=ctl.signal;
+  return fetch(S.rx,o1).then(function(r){clearTimeout(tm);
+    return r.json().then(function(j){if(j&&j.ok)return 'ok';throw new Error(j&&j.err?'서버가 받지 않았어요('+String(j.err).slice(0,40)+')':'서버가 받지 않았어요')},
+      function(){throw new Error('서버 응답을 읽지 못했어요. 관리자에게 수신 설정을 확인해 달라고 하세요')})},
+  function(e){clearTimeout(tm);
+    if(e&&e.name==='AbortError')throw new Error('시간이 너무 오래 걸려요');
+    if(navigator.onLine===false)throw new Error('인터넷에 연결돼 있지 않아요');
+    /* 브라우저가 응답 읽기를 막은 경우(CORS)에도 전송은 되므로 한 번 더 보내 도달만 확인 */
+    return fetch(S.rx,{method:'POST',mode:'no-cors',headers:hd,body:body}).then(function(){return 'sent'},function(){throw new Error('인터넷 연결을 확인해 주세요')})})}
+/* 관찰자: 연결이 돌아오면 못 보낸 제출을 조용히 다시 보냄 */
+function rxBg(){if(!OBSM||!S.rx)return;var pend='';try{pend=LS.getItem('bbs12_rx_pend')||''}catch(e){}if(!pend)return;
+  var p=subPayload();if(!p.r.length)return;
+  bbPack(p).then(function(code){return rxSend(code,p)}).then(function(){try{LS.removeItem('bbs12_rx_pend');LS.setItem('bbs12_sub_at',String(Date.now()))}catch(e){}obBarInit();try{oa.noScroll=true;oaRender()}catch(e){}fuToast('📡 못 보냈던 제출을 관리자에게 보냈어요.')},function(){})}
+window.addEventListener('online',function(){setTimeout(rxBg,800)});
+/* 관리자: 가져오기 */
+function rxStateRender(){var e=$('#rxState');if(!e)return;
+  if(!S.rx){e.innerHTML='<span class="rx-off">꺼짐</span> — 관찰자가 제출하면 링크·코드로 받아요.';var pb=$('#btnRxPull');if(pb)pb.hidden=true;return}
+  e.innerHTML='<span class="rx-on">켜짐 ✓</span> · 마지막 확인: '+(S.rxLast?esc(new Date(S.rxLast).toLocaleString('ko-KR')):'아직 없음')+(S.rxMsg?'<br><span class="note">'+esc(S.rxMsg)+'</span>':'');var pb2=$('#btnRxPull');if(pb2)pb2.hidden=false}
+var rxBusy=false;
+function rxPull(manual){
+  if(OBSM||!S.rx||!S.rxKey||!S.invId){if(manual)fuToast('자동 수신이 아직 설정되지 않았어요.',true);return Promise.resolve()}
+  if(rxBusy)return Promise.resolve();rxBusy=true;
+  var u=S.rx+'?key='+encodeURIComponent(S.rxKey)+'&id='+encodeURIComponent(S.invId)+'&since='+(+S.rxAt||0);
+  var ctl=window.AbortController?new AbortController():null,tm=setTimeout(function(){if(ctl)ctl.abort()},20000);
+  return fetch(u,ctl?{cache:'no-store',signal:ctl.signal}:{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){clearTimeout(tm);
+    if(!j||!j.ok)throw new Error(j&&j.err==='key'?'수신 키가 맞지 않아요. 설정을 다시 해 주세요':'서버 응답이 올바르지 않아요');
+    S.rxLast=Date.now();
+    var rows=(j.rows||[]).filter(function(r){return r&&/^BBS[01]\.[A-Za-z0-9_-]+$/.test(String(r.code||''))});
+    if(!rows.length){S.rxMsg='새 제출 없음';save();rxStateRender();if(manual)fuToast('새로 도착한 제출이 없어요.');return}
+    var mx=rows.reduce(function(m,r){return Math.max(m,+r.t||0)},+S.rxAt||0);
+    return subRun(rows.map(function(r){return r.code}).join('\n')).then(function(){
+      S.rxAt=mx;var m=$('#subMsg');S.rxMsg=m&&m.textContent?m.textContent.slice(0,140):'가져왔어요';save();rxStateRender();
+      fuToast('📡 새 제출 '+rows.length+'건을 자동으로 가져왔어요.')})
+  }).catch(function(e){clearTimeout(tm);S.rxMsg='가져오기 실패: '+(e&&e.name==='AbortError'?'시간 초과':(e&&e.message||e));try{save()}catch(x){}rxStateRender();if(manual)fuToast(S.rxMsg,true)}).then(function(){rxBusy=false})}
+function rxAuto(){if(OBSM||!S.rx||document.hidden)return;rxPull(false)}
+document.addEventListener('visibilitychange',function(){if(!document.hidden)setTimeout(rxAuto,400)});
+setInterval(rxAuto,90000);setTimeout(rxAuto,2500);
+/* 관리자: 설정 창 */
+function rxOpen(){readForm();
+  if(!S.invId){S.invId=invNew()}
+  if(!S.rxKey){S.rxKey=rxKeyNew()}save();
+  var sc=rxScript(S.rxKey);
+  bbOpen('📡 자동 수신 설정',
+   '<div class="note" style="line-height:1.6">관찰자가 <b>제출하기</b>를 누르면 <b>내 구글 시트</b>로 바로 들어오고, 이 프로그램을 열면 <b>자동으로 관찰일지에 합쳐져요.</b> 한 번만 설정하면 돼요(약 5분). 내 구글 계정만 있으면 되고 비용은 없어요.</div>'
+   +'<ol class="rx-ol"><li><b>구글 시트</b>를 새로 만드세요. (sheets.google.com → 빈 스프레드시트)</li>'
+   +'<li>메뉴 <b>확장 프로그램 → Apps Script</b>를 열고, 기존 코드를 모두 지운 뒤 아래 <b>스크립트를 붙여 넣고 저장(💾)</b>하세요.<div class="bbrow"><button type="button" class="primary sm" id="rxCp">📋 스크립트 복사</button></div><textarea id="rxSc" readonly rows="4" style="width:100%;font:11px/1.35 monospace">'+esc(sc)+'</textarea></li>'
+   +'<li>오른쪽 위 <b>배포 → 새 배포 → 유형: 웹 앱</b><br>· 다음 사용자 인증으로 실행: <b>나</b><br>· 액세스 권한: <b>모든 사용자</b><br>→ <b>배포</b> → 권한 검토에서 <b>내 계정 허용</b> (“확인되지 않은 앱”이면 <b>고급 → 이동</b>)</li>'
+   +'<li>나온 <b>웹 앱 URL</b>(…/exec)을 복사해 아래에 붙여 넣고 <b>연결 시험</b>을 누르세요.</li></ol>'
+   +'<label class="f" for="rxUrl" style="display:block">웹 앱 URL</label><input id="rxUrl" type="url" inputmode="url" autocomplete="off" placeholder="https://script.google.com/macros/s/…/exec" style="width:100%" value="'+esc(S.rx||'')+'">'
+   +'<div class="bbrow"><button type="button" class="primary sm" id="rxTest">🔌 연결 시험 · 저장</button>'+(S.rx?'<button type="button" class="sm" id="rxOff">끄기</button>':'')+'<button type="button" class="sm" id="rxNo">닫기</button></div><div id="rxMsg" class="sb-msg" role="status"></div>'
+   +'<ul class="note bbul"><li>스크립트를 <b>고쳐 다시 배포</b>했다면 <b>새 배포 → 새 URL</b>이 나올 수 있어요. 그땐 URL을 다시 넣으세요.</li><li>시트에는 관찰자 별칭과 제출 코드가 쌓여요. <b>시트 공유는 하지 마세요.</b> (읽기는 이 프로그램의 비밀 키가 있어야 해서 URL만으로는 읽을 수 없어요.)</li><li>설정을 켜거나 바꾼 뒤에는 <b>초대 코드를 새로 만들어</b> 관찰자에게 다시 보내세요. 예전 코드로 들어온 관찰자는 기존 방식(카톡·문자 공유)으로 제출해요.</li></ul>');
+  $('#rxCp').onclick=function(){bbCopy(sc,'스크립트를 복사했어요. Apps Script 편집기에 붙여 넣으세요.')};
+  $('#rxNo').onclick=bbClose;
+  var off=$('#rxOff');if(off)off.onclick=function(){S.rx='';S.rxAt=0;S.rxMsg='';save();rxStateRender();bbClose();fuToast('자동 수신을 껐어요. 초대 코드를 새로 만들어 보내면 기존 방식으로 돌아가요.')};
+  $('#rxTest').onclick=function(){var u=String($('#rxUrl').value||'').trim(),m=$('#rxMsg'),say=function(t,bad){m.textContent=t;m.className='sb-msg'+(bad?' bad':' good')};
+    if(!rxOk(u)){say('URL이 올바르지 않아요. https://script.google.com/macros/s/…/exec 로 끝나는 “웹 앱 URL”을 붙여 넣어 주세요.',true);return}
+    say('연결 확인 중…');$('#rxTest').disabled=true;
+    var ctl=window.AbortController?new AbortController():null,tm=setTimeout(function(){if(ctl)ctl.abort()},20000);
+    fetch(u+'?ping=1&key='+encodeURIComponent(S.rxKey),ctl?{cache:'no-store',signal:ctl.signal}:{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){clearTimeout(tm);
+      if(!j||!j.ok)throw new Error('응답이 올바르지 않아요');
+      if(!j.keyOk){say('연결은 됐지만 이 화면의 스크립트와 키가 달라요. 위 스크립트를 다시 복사해 붙여 넣고 “배포 → 배포 관리 → 편집 → 새 버전”으로 올려 주세요.',true);return}
+      S.rx=u;S.rxAt=0;S.rxMsg='';save();rxStateRender();say('✅ 연결됐어요. 이제 초대 코드를 새로 만들어 관찰자에게 보내세요.');
+      var b=document.createElement('button');b.type='button';b.className='primary sm';b.textContent='🔑 초대 코드 만들기';b.onclick=function(){bbClose();setTimeout(invOpen,60)};$('#rxMsg').parentNode.insertBefore(b,$('#rxMsg').nextSibling);setTimeout(rxAuto,200)
+    }).catch(function(e){clearTimeout(tm);say('연결하지 못했어요: '+(e&&e.name==='AbortError'?'시간 초과':'URL·배포 설정(액세스: 모든 사용자)을 확인해 주세요')+'. 배포 직후에는 1분쯤 기다려야 할 때도 있어요.',true)}).then(function(){var t=$('#rxTest');if(t)t.disabled=false})}}
+var _rb=$('#btnRx');if(_rb)_rb.onclick=rxOpen;
+var _rp=$('#btnRxPull');if(_rp)_rp.onclick=function(){rxPull(true)};
+rxStateRender();
 brandRender();roleInit();
 
 var _al0=afterLoad;afterLoad=function(){var r=_al0.apply(this,arguments);try{subLogRender();obBarInit();brandRender()}catch(e){}return r};

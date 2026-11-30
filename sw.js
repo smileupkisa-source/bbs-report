@@ -1,5 +1,5 @@
 /* BBS — 오프라인에서도 열리게 하는 서비스 워커 (캐시 이름은 릴리스 스크립트가 버전 번호로 자동 맞춰요) */
-var V='bbs-v1.1.1';
+var V='bbs-v1.3.0';
 var SHELL=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',function(e){
   e.waitUntil(caches.open(V).then(function(c){return c.addAll(SHELL)}).then(function(){return self.skipWaiting()}))});
